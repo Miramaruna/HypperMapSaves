@@ -1,0 +1,2818 @@
+{
+  "map": "FlatGrass",
+  "props": [
+    {
+      "name": "Floor",
+      "uniqueId": 29.86187,
+      "position": {
+        "x": 0.514066041,
+        "y": 0.520001233,
+        "z": 5.41545963
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 71.72931,
+      "position": {
+        "x": -6.490894,
+        "y": 0.520001233,
+        "z": 5.41546
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 211.735718,
+      "position": {
+        "x": -13.4958544,
+        "y": 0.520001233,
+        "z": 5.415461
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 449.881,
+      "position": {
+        "x": -20.5008144,
+        "y": 0.520001233,
+        "z": 5.41546154
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 786.165161,
+      "position": {
+        "x": -27.5057735,
+        "y": 0.520001233,
+        "z": 5.415462
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 1220.5885,
+      "position": {
+        "x": -34.5107346,
+        "y": 0.520001233,
+        "z": 5.415463
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 1753.15051,
+      "position": {
+        "x": -41.5156937,
+        "y": 0.520001233,
+        "z": 5.41546345
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 2383.85132,
+      "position": {
+        "x": -48.5206528,
+        "y": 0.520001233,
+        "z": 5.415464
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 3112.69116,
+      "position": {
+        "x": -55.52561,
+        "y": 0.520001233,
+        "z": 5.415465
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 3939.67,
+      "position": {
+        "x": -62.53057,
+        "y": 0.520001233,
+        "z": 5.41546535
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 4864.7876,
+      "position": {
+        "x": -69.53553,
+        "y": 0.520001233,
+        "z": 5.415466
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 4980.32861,
+      "position": {
+        "x": -69.53553,
+        "y": 0.520001233,
+        "z": 12.0361176
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 4059.11475,
+      "position": {
+        "x": -62.56178,
+        "y": 0.520001233,
+        "z": 12.0361166
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 3235.16748,
+      "position": {
+        "x": -55.588028,
+        "y": 0.520001233,
+        "z": 12.0361166
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 2508.48657,
+      "position": {
+        "x": -48.6142769,
+        "y": 0.520001233,
+        "z": 12.0361156
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 1879.07178,
+      "position": {
+        "x": -41.6405258,
+        "y": 0.520001233,
+        "z": 12.0361147
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 1346.92371,
+      "position": {
+        "x": -34.6667747,
+        "y": 0.520001233,
+        "z": 12.0361147
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 912.042,
+      "position": {
+        "x": -27.6930237,
+        "y": 0.520001233,
+        "z": 12.0361137
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 574.4267,
+      "position": {
+        "x": -20.7192726,
+        "y": 0.520001233,
+        "z": 12.0361128
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 334.077759,
+      "position": {
+        "x": -13.7455215,
+        "y": 0.520001233,
+        "z": 12.0361128
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 190.995255,
+      "position": {
+        "x": -6.77177048,
+        "y": 0.520001233,
+        "z": 12.0361118
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 145.179169,
+      "position": {
+        "x": 0.201980591,
+        "y": 0.520001233,
+        "z": 12.0361109
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 2.04943967,
+      "position": {
+        "x": 0.514065444,
+        "y": 0.520001233,
+        "z": -1.230762
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 38.1133575,
+      "position": {
+        "x": -2.97496843,
+        "y": 5.03000259,
+        "z": 1.99047589
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 138.7783,
+      "position": {
+        "x": -10.46496,
+        "y": 5.03000259,
+        "z": 1.99047589
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 351.64325,
+      "position": {
+        "x": -17.9549522,
+        "y": 5.03000259,
+        "z": 1.99047589
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 676.707947,
+      "position": {
+        "x": -25.4449425,
+        "y": 5.03000259,
+        "z": 1.99047589
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 1113.973,
+      "position": {
+        "x": -32.9349365,
+        "y": 5.03000259,
+        "z": 1.99047589
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 1663.43762,
+      "position": {
+        "x": -40.4249268,
+        "y": 5.03000259,
+        "z": 1.99047589
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 2325.10229,
+      "position": {
+        "x": -47.914917,
+        "y": 5.03000259,
+        "z": 1.99047589
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 3098.9668,
+      "position": {
+        "x": -55.4049072,
+        "y": 5.03000259,
+        "z": 1.99047589
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 3985.031,
+      "position": {
+        "x": -62.8948975,
+        "y": 5.03000259,
+        "z": 1.99047589
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 4983.295,
+      "position": {
+        "x": -70.38489,
+        "y": 5.03000259,
+        "z": 1.99047589
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 5216.04,
+      "position": {
+        "x": -70.38489,
+        "y": 5.03000259,
+        "z": 15.385294
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 4208.63135,
+      "position": {
+        "x": -62.822155,
+        "y": 5.03000259,
+        "z": 15.385294
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 3315.612,
+      "position": {
+        "x": -55.2594223,
+        "y": 5.03000259,
+        "z": 15.385294
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 2536.98242,
+      "position": {
+        "x": -47.69669,
+        "y": 5.03000259,
+        "z": 15.385294
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 1872.74268,
+      "position": {
+        "x": -40.1339569,
+        "y": 5.03000259,
+        "z": 15.385294
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 1322.89282,
+      "position": {
+        "x": -32.5712242,
+        "y": 5.03000259,
+        "z": 15.385294
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 887.4328,
+      "position": {
+        "x": -25.0084915,
+        "y": 5.03000259,
+        "z": 15.385294
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 566.3627,
+      "position": {
+        "x": -17.4457588,
+        "y": 5.03000259,
+        "z": 15.385294
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 359.6824,
+      "position": {
+        "x": -9.883026,
+        "y": 5.03000259,
+        "z": 15.385294
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 267.391968,
+      "position": {
+        "x": -2.32029724,
+        "y": 5.03000259,
+        "z": 15.385294
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 289.4913,
+      "position": {
+        "x": 5.24243164,
+        "y": 5.03000259,
+        "z": 15.385294
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 276.1385,
+      "position": {
+        "x": 4.133999,
+        "y": 5.03000355,
+        "z": 15.288806
+      },
+      "rotation": {
+        "x": -5.1710165E-09,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -5.1710165E-09
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 104.505508,
+      "position": {
+        "x": 4.133999,
+        "y": 5.03000259,
+        "z": 7.88128376
+      },
+      "rotation": {
+        "x": -5.1710165E-09,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -5.1710165E-09
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 42.61531,
+      "position": {
+        "x": 4.133999,
+        "y": 5.03000164,
+        "z": 0.473759651
+      },
+      "rotation": {
+        "x": -5.1710165E-09,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -5.1710165E-09
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 38.7677422,
+      "position": {
+        "x": -2.98014069,
+        "y": 5.13000774,
+        "z": 1.88931775
+      },
+      "rotation": {
+        "x": -4.51325366E-11,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -4.51325366E-11
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 64.55291,
+      "position": {
+        "x": 4.6316185,
+        "y": 5.014502,
+        "z": -4.23742676
+      },
+      "rotation": {
+        "x": -0.499999881,
+        "y": 0.5000001,
+        "z": -0.5000001,
+        "w": -0.499999881
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Pillar",
+      "uniqueId": 2.97292924,
+      "position": {
+        "x": 0.198228836,
+        "y": -1.71266735,
+        "z": 0.0201255959
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.287764E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 4.15119028,
+      "position": {
+        "x": 0.212547138,
+        "y": 2.022097,
+        "z": -0.130909041
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.37677947E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "Добро пожаловать на мою карту! Здесь ты увидишь как работают механизмы в нашей любимой игре.",
+        "Color": null
+      }
+    },
+    {
+      "name": "SpawnPoint",
+      "uniqueId": 3.80489945,
+      "position": {
+        "x": 0.219887644,
+        "y": 0.6727103,
+        "z": -1.81769347
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "CorridorDeadend",
+      "uniqueId": 121.781441,
+      "position": {
+        "x": -2.30900741,
+        "y": 0.6299827,
+        "z": 10.7727919
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 5.961335E-08,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Pillar",
+      "uniqueId": 145.788132,
+      "position": {
+        "x": 0.8048752,
+        "y": -2.906153,
+        "z": 11.6916456
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -7.49625E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Button",
+      "uniqueId": 138.405,
+      "position": {
+        "x": 0.8344326,
+        "y": 1.65102243,
+        "z": 11.6182117
+      },
+      "rotation": {
+        "x": -2.397764E-12,
+        "y": 0.9238795,
+        "z": -0.382683456,
+        "w": -2.98038429E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": false
+      },
+      "runtimeData": {
+        "connectedIds": [],
+        "Signal": false
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 130.187866,
+      "position": {
+        "x": -1.67472291,
+        "y": 2.00629377,
+        "z": 11.1066628
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9509736,
+        "z": 0.0,
+        "w": 0.309272259
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "Кнопка - Активирует механизм при нажатии, так же можно сделать из неё рычаг нажав функцию \"залипание\"",
+        "Color": null
+      }
+    },
+    {
+      "name": "LogicGate",
+      "uniqueId": 245.765411,
+      "position": {
+        "x": 0.70191735,
+        "y": 2.53184175,
+        "z": 15.4551773
+      },
+      "rotation": {
+        "x": -9.684694E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -9.684694E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Mode": "OR"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          244.34375
+        ]
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 235.278564,
+      "position": {
+        "x": -0.885327041,
+        "y": 1.53537142,
+        "z": 15.2360554
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.05159177E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "С \"залипанием\"",
+        "Color": null
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 239.575424,
+      "position": {
+        "x": 2.26858258,
+        "y": 1.51379406,
+        "z": 15.2360554
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.45828654E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "Без \"залипания\"",
+        "Color": null
+      }
+    },
+    {
+      "name": "Button",
+      "uniqueId": 233.615463,
+      "position": {
+        "x": -0.861211061,
+        "y": 1.74892426,
+        "z": 15.1596518
+      },
+      "rotation": {
+        "x": -3.13393862E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -3.13393862E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": true
+      },
+      "runtimeData": {
+        "connectedIds": [
+          245.765411
+        ],
+        "Signal": false
+      }
+    },
+    {
+      "name": "Button",
+      "uniqueId": 237.735962,
+      "position": {
+        "x": 2.27295256,
+        "y": 1.7274766,
+        "z": 15.1520786
+      },
+      "rotation": {
+        "x": -3.152484E-08,
+        "y": 0.7071069,
+        "z": -0.70710665,
+        "w": -3.15248521E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": false
+      },
+      "runtimeData": {
+        "connectedIds": [
+          245.765411
+        ],
+        "Signal": false
+      }
+    },
+    {
+      "name": "Lamp",
+      "uniqueId": 244.34375,
+      "position": {
+        "x": 0.7802237,
+        "y": 3.236807,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "CorridorDeadend",
+      "uniqueId": 214.507629,
+      "position": {
+        "x": -9.902409,
+        "y": 0.6299827,
+        "z": 10.7727928
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 5.961335E-08,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 206.541412,
+      "position": {
+        "x": -9.133098,
+        "y": 1.76429439,
+        "z": 10.9551449
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9868472,
+        "z": 0.0,
+        "w": 0.161656022
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "ЛОГИЧЕСКИЕ ВЕНТИЛИ: Самые сложные механизмы ",
+        "Color": null
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 307.7381,
+      "position": {
+        "x": -8.450588,
+        "y": 2.04652357,
+        "z": 15.2360554
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.470013E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "OR: Можно нажать любую кнопку чтобы активировать сигнал. ",
+        "Color": null
+      }
+    },
+    {
+      "name": "LogicGate",
+      "uniqueId": 307.379639,
+      "position": {
+        "x": -8.426326,
+        "y": 1.76595569,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Mode": "OR"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          300.619934
+        ]
+      }
+    },
+    {
+      "name": "Button",
+      "uniqueId": 314.771729,
+      "position": {
+        "x": -8.941958,
+        "y": 1.24700379,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": false
+      },
+      "runtimeData": {
+        "connectedIds": [
+          307.379639
+        ],
+        "Signal": false
+      }
+    },
+    {
+      "name": "Button",
+      "uniqueId": 296.908264,
+      "position": {
+        "x": -7.895979,
+        "y": 1.141798,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": false
+      },
+      "runtimeData": {
+        "connectedIds": [
+          307.379639
+        ],
+        "Signal": false
+      }
+    },
+    {
+      "name": "Lamp",
+      "uniqueId": 300.619934,
+      "position": {
+        "x": -8.003005,
+        "y": 1.82037258,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": -1.64547629E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.64547629E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "LogicGate",
+      "uniqueId": 275.304138,
+      "position": {
+        "x": -6.21379948,
+        "y": 1.85330486,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Mode": "AND"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          270.077271
+        ]
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 274.64386,
+      "position": {
+        "x": -6.18533039,
+        "y": 2.06110573,
+        "z": 15.2360554
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.389572E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "AND: Чтобы подать сигнал нужно зажать две кнопки одновременно.",
+        "Color": null
+      }
+    },
+    {
+      "name": "Button",
+      "uniqueId": 279.515137,
+      "position": {
+        "x": -6.703735,
+        "y": 1.14760554,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": false
+      },
+      "runtimeData": {
+        "connectedIds": [
+          275.304138
+        ],
+        "Signal": false
+      }
+    },
+    {
+      "name": "Button",
+      "uniqueId": 268.02356,
+      "position": {
+        "x": -5.777734,
+        "y": 1.07326674,
+        "z": 15.2803612
+      },
+      "rotation": {
+        "x": -2.76257932E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -2.76257932E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": false
+      },
+      "runtimeData": {
+        "connectedIds": [
+          275.304138
+        ],
+        "Signal": false
+      }
+    },
+    {
+      "name": "Lamp",
+      "uniqueId": 270.077271,
+      "position": {
+        "x": -5.792594,
+        "y": 1.80693769,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 250.719116,
+      "position": {
+        "x": -3.780006,
+        "y": 2.07202458,
+        "z": 15.2360554
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.44602577E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "Остальные логические элементы будут добавлены потом.",
+        "Color": null
+      }
+    },
+    {
+      "name": "CorridorDeadend",
+      "uniqueId": 416.9198,
+      "position": {
+        "x": -17.3340664,
+        "y": 0.6299827,
+        "z": 10.7727938
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 5.961335E-08,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 403.070465,
+      "position": {
+        "x": -16.7651062,
+        "y": 1.74755168,
+        "z": 10.9063168
+      },
+      "rotation": {
+        "x": 3.55271368E-15,
+        "y": 0.983639538,
+        "z": 2.842171E-14,
+        "w": 0.180147946
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "ТАЙМЕР: Передаёт сигнал с задержкой измеряющейся в секундах",
+        "Color": null
+      }
+    },
+    {
+      "name": "Timer",
+      "uniqueId": 423.566528,
+      "position": {
+        "x": -13.649025,
+        "y": 2.00313973,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Time": 2.0
+      },
+      "runtimeData": {
+        "connectedIds": [
+          422.513123
+        ]
+      }
+    },
+    {
+      "name": "Button",
+      "uniqueId": 421.722656,
+      "position": {
+        "x": -13.65288,
+        "y": 1.4364748,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": false
+      },
+      "runtimeData": {
+        "connectedIds": [
+          423.566528
+        ],
+        "Signal": false
+      }
+    },
+    {
+      "name": "Spawner",
+      "uniqueId": 422.513123,
+      "position": {
+        "x": -13.6241407,
+        "y": 2.5401752,
+        "z": 15.1803627
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 2.28394565E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Prop name": "Crate",
+        "Kinematic": false,
+        "Distance": 1.0,
+        "Delete after": 5.0
+      },
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "CorridorDeadend",
+      "uniqueId": 734.1553,
+      "position": {
+        "x": -24.8536777,
+        "y": 0.6299827,
+        "z": 10.7727947
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 5.961335E-08,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 704.839233,
+      "position": {
+        "x": -24.0026741,
+        "y": 1.97171307,
+        "z": 11.1724319
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9639617,
+        "z": 0.0,
+        "w": 0.266040981
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "СПАВНЕР: Спавнит предмет указанный в названии",
+        "Color": null
+      }
+    },
+    {
+      "name": "Spawner",
+      "uniqueId": 762.073,
+      "position": {
+        "x": -22.8360653,
+        "y": 2.707217,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Prop name": "Crate",
+        "Kinematic": false,
+        "Distance": 1.0,
+        "Delete after": 5.0
+      },
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "Spawner",
+      "uniqueId": 646.1172,
+      "position": {
+        "x": -20.1368732,
+        "y": 2.713928,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Prop name": "Pumpkin",
+        "Kinematic": false,
+        "Distance": 1.0,
+        "Delete after": 5.0
+      },
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 762.4773,
+      "position": {
+        "x": -22.8827972,
+        "y": 2.80110931,
+        "z": 15.1989689
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.29583871E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "Crate",
+        "Color": null
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 648.3158,
+      "position": {
+        "x": -20.2065716,
+        "y": 2.80586433,
+        "z": 15.2360554
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -5.37593223E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "Pumpkin",
+        "Color": null
+      }
+    },
+    {
+      "name": "Button",
+      "uniqueId": 674.839355,
+      "position": {
+        "x": -20.9410725,
+        "y": 1.74722075,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": false
+      },
+      "runtimeData": {
+        "connectedIds": [
+          646.1172
+        ],
+        "Signal": false
+      }
+    },
+    {
+      "name": "Button",
+      "uniqueId": 726.37616,
+      "position": {
+        "x": -22.13892,
+        "y": 1.72808671,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": false
+      },
+      "runtimeData": {
+        "connectedIds": [
+          762.073
+        ],
+        "Signal": false
+      }
+    },
+    {
+      "name": "CorridorDeadend",
+      "uniqueId": 1182.18555,
+      "position": {
+        "x": -32.645607,
+        "y": 0.6299827,
+        "z": 10.7727957
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 5.961335E-08,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CorridorDeadend",
+      "uniqueId": 1713.321,
+      "position": {
+        "x": -39.96087,
+        "y": 0.6299827,
+        "z": 10.7727966
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 5.961335E-08,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CorridorDeadend",
+      "uniqueId": 2351.48267,
+      "position": {
+        "x": -47.27613,
+        "y": 0.6299827,
+        "z": 10.7727976
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 5.961335E-08,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CorridorDeadend",
+      "uniqueId": 3096.67041,
+      "position": {
+        "x": -54.5913925,
+        "y": 0.6299827,
+        "z": 10.7727985
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 5.961335E-08,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CorridorDeadend",
+      "uniqueId": 3948.884,
+      "position": {
+        "x": -61.9066544,
+        "y": 0.6299827,
+        "z": 10.7727995
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 5.961335E-08,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CorridorDeadend",
+      "uniqueId": 4908.124,
+      "position": {
+        "x": -69.22192,
+        "y": 0.6299827,
+        "z": 10.7728
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 5.961335E-08,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Remover",
+      "uniqueId": 1071.71875,
+      "position": {
+        "x": -28.9859829,
+        "y": 1.04317391,
+        "z": 15.1803608
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -6.003543E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Distance": 1.0
+      },
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "Button",
+      "uniqueId": 997.3536,
+      "position": {
+        "x": -29.0588932,
+        "y": 0.6300025,
+        "z": 12.3506031
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": false
+      },
+      "runtimeData": {
+        "connectedIds": [
+          1056.69287,
+          1078.50818
+        ],
+        "Signal": false
+      }
+    },
+    {
+      "name": "Spawner",
+      "uniqueId": 1056.69287,
+      "position": {
+        "x": -28.9943848,
+        "y": 1.70143342,
+        "z": 14.5987549
+      },
+      "rotation": {
+        "x": -7.2068E-09,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -7.2068E-09
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Prop name": "Pumpkin",
+        "Kinematic": false,
+        "Distance": 1.0,
+        "Delete after": 5.0
+      },
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "Timer",
+      "uniqueId": 1078.50818,
+      "position": {
+        "x": -29.0061321,
+        "y": 1.97342587,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Time": 1.0
+      },
+      "runtimeData": {
+        "connectedIds": [
+          1071.71875
+        ]
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 1144.51758,
+      "position": {
+        "x": -31.96721,
+        "y": 1.63022316,
+        "z": 10.9525089
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.982989848,
+        "z": 0.0,
+        "w": 0.1836599
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "РЕМУВЕР: Удаляет предметы которые находятся в зоне действия механизма",
+        "Color": null
+      }
+    },
+    {
+      "name": "Repulsor",
+      "uniqueId": 1516.5166,
+      "position": {
+        "x": -36.34932,
+        "y": 0.7224291,
+        "z": 13.9542732
+      },
+      "rotation": {
+        "x": -7.774472E-09,
+        "y": -0.7071068,
+        "z": -0.7071068,
+        "w": 7.774472E-09
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Distance": 1.0,
+        "Force": 10.0
+      },
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "Button",
+      "uniqueId": 1502.75586,
+      "position": {
+        "x": -36.41903,
+        "y": 0.6300025,
+        "z": 13.2670012
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": false
+      },
+      "runtimeData": {
+        "connectedIds": [
+          1516.5166
+        ],
+        "Signal": false
+      }
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 1580.03674,
+      "position": {
+        "x": -36.25045,
+        "y": 4.963609,
+        "z": 15.53397
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -3.88758856E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 1650.03088,
+      "position": {
+        "x": -39.0972748,
+        "y": 1.75566709,
+        "z": 10.878953
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9955375,
+        "z": 0.0,
+        "w": 0.0943665
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "Отталкиватель: толкает объект в зоне действия ",
+        "Color": null
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 2177.17285,
+      "position": {
+        "x": -44.06415,
+        "y": 1.84012735,
+        "z": 15.2360554
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.377168E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "ААА ЖОПА",
+        "Color": null
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 2294.66455,
+      "position": {
+        "x": -46.6082,
+        "y": 1.81818759,
+        "z": 10.9102917
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.988042831,
+        "z": 0.0,
+        "w": 0.154179767
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "Монитор: он и в Африке монитор. Работает как табличка",
+        "Color": null
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 3041.43677,
+      "position": {
+        "x": -53.9562225,
+        "y": 1.935529,
+        "z": 11.2435074
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9238795,
+        "z": 0.0,
+        "w": 0.382683575
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "Самое сладкое: Мотор. Перемещает предмет из точки А в точку Б по заданным координатам.",
+        "Color": null
+      }
+    },
+    {
+      "name": "Box2",
+      "uniqueId": 2860.07129,
+      "position": {
+        "x": -51.40002,
+        "y": 0.65,
+        "z": 14.7542048
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.289146E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Mover",
+      "uniqueId": 2819.1582,
+      "position": {
+        "x": -51.39897,
+        "y": 0.6300025,
+        "z": 13.3006353
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Speed": 5.0,
+        "Position A": 0.65,
+        "Position B": 4.65,
+        "Direction": "Y"
+      },
+      "runtimeData": {
+        "connectedIds": [],
+        "PropUniqueId": 2860.07129,
+        "PointAB": false,
+        "MoveProcess": false
+      }
+    },
+    {
+      "name": "Button",
+      "uniqueId": 2783.491,
+      "position": {
+        "x": -51.3642,
+        "y": 0.6300025,
+        "z": 12.0338278
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": false
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2819.1582
+        ],
+        "Signal": false
+      }
+    },
+    {
+      "name": "ChainlinkGroup",
+      "uniqueId": 2832.92358,
+      "position": {
+        "x": -50.80665,
+        "y": 4.98744535,
+        "z": 15.0576792
+      },
+      "rotation": {
+        "x": 2.220446E-16,
+        "y": 0.9997978,
+        "z": 0.0,
+        "w": 0.020108914
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "ChainlinkGroup",
+      "uniqueId": 2865.215,
+      "position": {
+        "x": -50.80665,
+        "y": 7.56081438,
+        "z": 15.0576792
+      },
+      "rotation": {
+        "x": 2.220446E-16,
+        "y": 0.9997978,
+        "z": 0.0,
+        "w": 0.020108914
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CorridorDeadend",
+      "uniqueId": 3119.5293,
+      "position": {
+        "x": -54.5913925,
+        "y": 4.822426,
+        "z": 10.7727985
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 5.961335E-08,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CorridorDeadend",
+      "uniqueId": 2374.65063,
+      "position": {
+        "x": -47.27613,
+        "y": 4.854373,
+        "z": 10.7727976
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 5.961335E-08,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 3871.28613,
+      "position": {
+        "x": -61.17551,
+        "y": 1.93357074,
+        "z": 11.1849985
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.949654162,
+        "z": 0.0,
+        "w": 0.3133003
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "Локальный ротатор: Поворачивает предмет на определённое количество градусов.",
+        "Color": null
+      }
+    },
+    {
+      "name": "Box2",
+      "uniqueId": 3648.52173,
+      "position": {
+        "x": -58.64423,
+        "y": 1.92976522,
+        "z": 14.3405781
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.99999243,
+        "z": 0.0,
+        "w": 0.00390930939
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "LocalRotator",
+      "uniqueId": 3591.88818,
+      "position": {
+        "x": -58.5190735,
+        "y": 0.6300025,
+        "z": 12.9232044
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Speed": 5.0,
+        "Degree": 360.0,
+        "Direction": "Y"
+      },
+      "runtimeData": {
+        "connectedIds": [],
+        "PropUniqueId": 3648.52173,
+        "RotateProcess": false,
+        "TempDegree": 0.0
+      }
+    },
+    {
+      "name": "Button",
+      "uniqueId": 3557.74316,
+      "position": {
+        "x": -58.4872437,
+        "y": 0.6300025,
+        "z": 11.6871157
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": false
+      },
+      "runtimeData": {
+        "connectedIds": [
+          3591.88818
+        ],
+        "Signal": false
+      }
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 6002.35645,
+      "position": {
+        "x": -76.53246,
+        "y": 0.520001233,
+        "z": 12.0361185
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 7122.299,
+      "position": {
+        "x": -83.5293961,
+        "y": 0.520001233,
+        "z": 12.0361185
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 5884.812,
+      "position": {
+        "x": -76.51937,
+        "y": 0.520001233,
+        "z": 5.41546631
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 7002.38428,
+      "position": {
+        "x": -83.50321,
+        "y": 0.520001233,
+        "z": 5.41546726
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.46758861E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 6096.60449,
+      "position": {
+        "x": -77.89314,
+        "y": 5.03000259,
+        "z": 1.99047589
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 7322.66162,
+      "position": {
+        "x": -85.4014,
+        "y": 5.03000259,
+        "z": 1.99047589
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 6324.076,
+      "position": {
+        "x": -77.85928,
+        "y": 5.03000259,
+        "z": 15.385294
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 7543.84473,
+      "position": {
+        "x": -85.33368,
+        "y": 5.03000259,
+        "z": 15.385294
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CorridorDeadend",
+      "uniqueId": 6213.6875,
+      "position": {
+        "x": -78.08481,
+        "y": 0.6299827,
+        "z": 10.7728014
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 5.961335E-08,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CorridorDeadend",
+      "uniqueId": 7415.55762,
+      "position": {
+        "x": -85.4348145,
+        "y": 0.6299827,
+        "z": 10.7728024
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 5.961335E-08,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 4509.9585,
+      "position": {
+        "x": -65.77644,
+        "y": 0.630002558,
+        "z": 13.5285206
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -9.60067048E-09
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 1.0,
+        "Mode": "Player",
+        "Object name": ""
+      },
+      "runtimeData": {
+        "connectedIds": [
+          4554.898
+        ]
+      }
+    },
+    {
+      "name": "Lamp",
+      "uniqueId": 4554.898,
+      "position": {
+        "x": -65.6776352,
+        "y": 2.84394646,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 4807.75342,
+      "position": {
+        "x": -68.4270554,
+        "y": 1.95461738,
+        "z": 11.0304861
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.978905439,
+        "z": 0.0,
+        "w": 0.204313815
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "Триггер: активирует сигнал если объект (игрок, предмет, машина) находится в радиусе действия.",
+        "Color": null
+      }
+    },
+    {
+      "name": "Lamp",
+      "uniqueId": 5703.86328,
+      "position": {
+        "x": -73.91329,
+        "y": 2.72579074,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 6095.64063,
+      "position": {
+        "x": -77.28,
+        "y": 1.72975421,
+        "z": 10.9749746
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9859989,
+        "z": 0.0,
+        "w": 0.166751549
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "Лампа: бесполезная хрень которую можно использовать как индикатор",
+        "Color": null
+      }
+    },
+    {
+      "name": "Button",
+      "uniqueId": 5599.541,
+      "position": {
+        "x": -73.78894,
+        "y": 2.06566358,
+        "z": 12.2664642
+      },
+      "rotation": {
+        "x": -4.74592738E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -4.74592738E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": false
+      },
+      "runtimeData": {
+        "connectedIds": [
+          5703.86328
+        ],
+        "Signal": false
+      }
+    },
+    {
+      "name": "PasswordPanel",
+      "uniqueId": 6922.091,
+      "position": {
+        "x": -81.7598343,
+        "y": 2.04010248,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Password": "2323"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          6777.37939
+        ]
+      }
+    },
+    {
+      "name": "Spawner",
+      "uniqueId": 6777.37939,
+      "position": {
+        "x": -80.81165,
+        "y": 3.68751144,
+        "z": 15.272789
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 0.0
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Prop name": "Pumpkin",
+        "Kinematic": false,
+        "Distance": 1.0,
+        "Delete after": 5.0
+      },
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 7308.20361,
+      "position": {
+        "x": -84.7423248,
+        "y": 1.87549257,
+        "z": 11.1096458
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.95810467,
+        "z": 0.0,
+        "w": 0.286418378
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "То же самое что и кнопка только чтобы активировать нужно ввести код. (код 2323)",
+        "Color": null
+      }
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 7623.08838,
+      "position": {
+        "x": -87.13935,
+        "y": 5.03000355,
+        "z": 2.12623358
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": -3.02172887E-09,
+        "z": 3.02172887E-09,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "WallPlain",
+      "uniqueId": 7688.737,
+      "position": {
+        "x": -87.13935,
+        "y": 5.03000259,
+        "z": 8.376734
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": -3.02172887E-09,
+        "z": 3.02172887E-09,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 7590.43,
+      "position": {
+        "x": -86.99012,
+        "y": 1.99935174,
+        "z": 4.376272
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "На этом всё. Некоторые механизмы были не показаны потому что я не разобрался в их работе.",
+        "Color": null
+      }
+    }
+  ]
+}

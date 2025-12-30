@@ -1,0 +1,9063 @@
+{
+  "map": "FlatGrass",
+  "props": [
+    {
+      "name": "Tire",
+      "uniqueId": 3.67356443,
+      "position": {
+        "x": 0.989845335,
+        "y": 0.519179761,
+        "z": 1.5569917
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.45828654E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 3.67427063,
+      "position": {
+        "x": 0.9936576,
+        "y": 0.61514926,
+        "z": 1.51937711
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.15421763E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 32.5964127,
+      "position": {
+        "x": 5.468958,
+        "y": 0.61514926,
+        "z": 1.519376
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.15421763E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 14.8683977,
+      "position": {
+        "x": -3.49019766,
+        "y": 0.61514926,
+        "z": 1.51937819
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.15421763E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 66.27244,
+      "position": {
+        "x": -7.974053,
+        "y": 0.61514926,
+        "z": 1.51937914
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.15421763E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 157.886414,
+      "position": {
+        "x": -12.4579086,
+        "y": 0.61514926,
+        "z": 1.51938021
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.15421763E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 101.824219,
+      "position": {
+        "x": 9.956772,
+        "y": 0.61514926,
+        "z": 1.519375
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.15421763E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 211.332962,
+      "position": {
+        "x": 14.4445858,
+        "y": 0.61514926,
+        "z": 1.519374
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.15421763E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 109.580566,
+      "position": {
+        "x": 5.741936,
+        "y": 0.558126,
+        "z": 8.734943
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 361.177216,
+      "position": {
+        "x": 18.93384,
+        "y": 0.61514926,
+        "z": 1.51937294
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.15421763E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 551.3282,
+      "position": {
+        "x": 23.4230938,
+        "y": 0.61514926,
+        "z": 1.519372
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.15421763E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 290.335175,
+      "position": {
+        "x": -16.9601955,
+        "y": 0.61514926,
+        "z": 1.51938128
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.15421763E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 463.3251,
+      "position": {
+        "x": -21.4624825,
+        "y": 0.61514926,
+        "z": 1.51938224
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.15421763E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadBend",
+      "uniqueId": 504.0476,
+      "position": {
+        "x": 20.6712055,
+        "y": 0.5595629,
+        "z": 8.742755
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071067,
+        "z": 0.0,
+        "w": -0.7071069
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadBend",
+      "uniqueId": 428.2796,
+      "position": {
+        "x": -18.7647667,
+        "y": 0.5509994,
+        "z": 8.709739
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 92.1478958,
+      "position": {
+        "x": -3.94355059,
+        "y": 0.5450462,
+        "z": 8.734943
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 912.9244,
+      "position": {
+        "x": -18.7299633,
+        "y": 0.55929774,
+        "z": 23.702322
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.10435334E-10,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 2256.99414,
+      "position": {
+        "x": -18.7299633,
+        "y": 0.55929774,
+        "z": 43.65627
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.10435334E-10,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 989.2457,
+      "position": {
+        "x": 20.6671925,
+        "y": 0.55929774,
+        "z": 23.702322
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.10435334E-10,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 2332.22583,
+      "position": {
+        "x": 20.6671925,
+        "y": 0.55929774,
+        "z": 43.6437874
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.10435334E-10,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadBend",
+      "uniqueId": 3861.879,
+      "position": {
+        "x": 20.6564922,
+        "y": 0.5576852,
+        "z": 58.6078262
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -5.62980829E-10
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 3468.50439,
+      "position": {
+        "x": 5.72149134,
+        "y": 0.559472144,
+        "z": 58.6127625
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadBend",
+      "uniqueId": 3788.227,
+      "position": {
+        "x": -18.74869,
+        "y": 0.542128,
+        "z": 58.6209831
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 3450.13965,
+      "position": {
+        "x": -3.792787,
+        "y": 0.546389639,
+        "z": 58.6127625
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 216.823532,
+      "position": {
+        "x": -13.7609062,
+        "y": 5.2087326,
+        "z": -0.5745533
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 65.82404,
+      "position": {
+        "x": 6.19379044,
+        "y": 5.2087326,
+        "z": -0.5745533
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 711.2044,
+      "position": {
+        "x": 26.1484871,
+        "y": 5.2087326,
+        "z": -0.5745533
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 765.4641,
+      "position": {
+        "x": 25.6087627,
+        "y": 5.21045876,
+        "z": 9.083312
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 0.7071068,
+        "z": -1.510064E-08,
+        "w": -1.510064E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 1519.49316,
+      "position": {
+        "x": 25.6087627,
+        "y": 5.21045876,
+        "z": 28.922924
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 0.7071068,
+        "z": -1.510064E-08,
+        "w": -1.510064E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 3060.74341,
+      "position": {
+        "x": 25.6087646,
+        "y": 5.21045876,
+        "z": 48.7625427
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 0.7071068,
+        "z": -1.510064E-08,
+        "w": -1.510064E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 669.832153,
+      "position": {
+        "x": -23.5640926,
+        "y": 5.18942165,
+        "z": 9.361386
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071068,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 1443.40869,
+      "position": {
+        "x": -23.5640926,
+        "y": 5.18942165,
+        "z": 29.3464165
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071068,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 3015.78833,
+      "position": {
+        "x": -23.5640926,
+        "y": 5.18942165,
+        "z": 49.3314476
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071068,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5828.046,
+      "position": {
+        "x": -22.0767689,
+        "y": 7.226106,
+        "z": 72.7217
+      },
+      "rotation": {
+        "x": -0.50000006,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.50000006
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 4791.925,
+      "position": {
+        "x": -21.4528522,
+        "y": 0.5263421,
+        "z": 65.8135452
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.469888E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 4619.66553,
+      "position": {
+        "x": -16.96955,
+        "y": 0.5263421,
+        "z": 65.8135452
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.469888E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 4487.60645,
+      "position": {
+        "x": -12.4862461,
+        "y": 0.5263421,
+        "z": 65.8135452
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.469888E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 4395.747,
+      "position": {
+        "x": -8.002943,
+        "y": 0.5263421,
+        "z": 65.8135452
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.469888E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 4344.088,
+      "position": {
+        "x": -3.51964,
+        "y": 0.5263421,
+        "z": 65.8135452
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.469888E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 4332.62842,
+      "position": {
+        "x": 0.9636631,
+        "y": 0.5263421,
+        "z": 65.8135452
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.469888E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 4361.369,
+      "position": {
+        "x": 5.446966,
+        "y": 0.5263421,
+        "z": 65.8135452
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.469888E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 4430.31,
+      "position": {
+        "x": 9.930269,
+        "y": 0.5263421,
+        "z": 65.8135452
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.469888E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 4539.451,
+      "position": {
+        "x": 14.4135723,
+        "y": 0.5263421,
+        "z": 65.8135452
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.469888E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 4688.792,
+      "position": {
+        "x": 18.8968754,
+        "y": 0.5263421,
+        "z": 65.8135452
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.469888E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 4878.33154,
+      "position": {
+        "x": 23.3801785,
+        "y": 0.5263421,
+        "z": 65.81354
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.469888E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5287.149,
+      "position": {
+        "x": 20.2564125,
+        "y": 0.5975873,
+        "z": 69.8317261
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707106233,
+        "z": 0.0,
+        "w": 0.707107365
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5097.791,
+      "position": {
+        "x": 14.8648977,
+        "y": 0.5975873,
+        "z": 69.83172
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707106233,
+        "z": 0.0,
+        "w": 0.707107365
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 4966.57,
+      "position": {
+        "x": 9.473383,
+        "y": 0.5975873,
+        "z": 69.83171
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707106233,
+        "z": 0.0,
+        "w": 0.707107365
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 4893.48535,
+      "position": {
+        "x": 4.081867,
+        "y": 0.5975873,
+        "z": 69.8317
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707106233,
+        "z": 0.0,
+        "w": 0.707107365
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 4878.538,
+      "position": {
+        "x": -1.30964661,
+        "y": 0.5975873,
+        "z": 69.8316956
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707106233,
+        "z": 0.0,
+        "w": 0.707107365
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 4921.726,
+      "position": {
+        "x": -6.70116043,
+        "y": 0.5975873,
+        "z": 69.83168
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707106233,
+        "z": 0.0,
+        "w": 0.707107365
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5023.053,
+      "position": {
+        "x": -12.0926743,
+        "y": 0.5975873,
+        "z": 69.83168
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707106233,
+        "z": 0.0,
+        "w": 0.707107365
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5182.51563,
+      "position": {
+        "x": -17.4841881,
+        "y": 0.5975873,
+        "z": 69.831665
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707106233,
+        "z": 0.0,
+        "w": 0.707107365
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5400.115,
+      "position": {
+        "x": -22.8757019,
+        "y": 0.5975873,
+        "z": 69.83166
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707106233,
+        "z": 0.0,
+        "w": 0.707107365
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5675.852,
+      "position": {
+        "x": -28.2672157,
+        "y": 0.5975873,
+        "z": 69.83165
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707106233,
+        "z": 0.0,
+        "w": 0.707107365
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5414.13525,
+      "position": {
+        "x": 20.2510719,
+        "y": 0.996273935,
+        "z": 70.73215
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707107067,
+        "z": 0.0,
+        "w": 0.7071066
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5225.286,
+      "position": {
+        "x": 14.8746758,
+        "y": 0.996273935,
+        "z": 70.7321548
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707107067,
+        "z": 0.0,
+        "w": 0.7071066
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5094.24756,
+      "position": {
+        "x": 9.498279,
+        "y": 0.996273935,
+        "z": 70.7321548
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707107067,
+        "z": 0.0,
+        "w": 0.7071066
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5021.021,
+      "position": {
+        "x": 4.12188148,
+        "y": 0.996273935,
+        "z": 70.73216
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707107067,
+        "z": 0.0,
+        "w": 0.7071066
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5005.605,
+      "position": {
+        "x": -1.25451469,
+        "y": 0.996273935,
+        "z": 70.73216
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707107067,
+        "z": 0.0,
+        "w": 0.7071066
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5048.00146,
+      "position": {
+        "x": -6.630913,
+        "y": 0.996273935,
+        "z": 70.73217
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707107067,
+        "z": 0.0,
+        "w": 0.7071066
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5148.209,
+      "position": {
+        "x": -12.007309,
+        "y": 0.996273935,
+        "z": 70.73218
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707107067,
+        "z": 0.0,
+        "w": 0.7071066
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5306.22656,
+      "position": {
+        "x": -17.3837051,
+        "y": 0.996273935,
+        "z": 70.73218
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707107067,
+        "z": 0.0,
+        "w": 0.7071066
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5522.05566,
+      "position": {
+        "x": -22.7601013,
+        "y": 0.996273935,
+        "z": 70.73218
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707107067,
+        "z": 0.0,
+        "w": 0.7071066
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5795.698,
+      "position": {
+        "x": -28.1365013,
+        "y": 0.996273935,
+        "z": 70.73219
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707107067,
+        "z": 0.0,
+        "w": 0.7071066
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5541.59,
+      "position": {
+        "x": 20.2703743,
+        "y": 1.40389979,
+        "z": 71.61516
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5351.73,
+      "position": {
+        "x": 14.8670139,
+        "y": 1.40389979,
+        "z": 71.61516
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5220.2627,
+      "position": {
+        "x": 9.463653,
+        "y": 1.40389979,
+        "z": 71.61516
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5147.188,
+      "position": {
+        "x": 4.06029129,
+        "y": 1.40389979,
+        "z": 71.61516
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5132.506,
+      "position": {
+        "x": -1.34306908,
+        "y": 1.40389979,
+        "z": 71.61516
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5176.21631,
+      "position": {
+        "x": -6.74643135,
+        "y": 1.40389979,
+        "z": 71.61516
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5278.31934,
+      "position": {
+        "x": -12.1497917,
+        "y": 1.40389979,
+        "z": 71.61516
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5438.815,
+      "position": {
+        "x": -17.553154,
+        "y": 1.40389979,
+        "z": 71.61516
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5657.703,
+      "position": {
+        "x": -22.9565125,
+        "y": 1.40389979,
+        "z": 71.61516
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5934.98535,
+      "position": {
+        "x": -28.3598747,
+        "y": 1.40389979,
+        "z": 71.6151657
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5748.338,
+      "position": {
+        "x": -17.0862656,
+        "y": 1.674447,
+        "z": 73.84845
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5614.8,
+      "position": {
+        "x": -12.5857935,
+        "y": 1.674447,
+        "z": 73.84845
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5521.77,
+      "position": {
+        "x": -8.085321,
+        "y": 1.674447,
+        "z": 73.84845
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5469.24854,
+      "position": {
+        "x": -3.58485031,
+        "y": 1.674447,
+        "z": 73.84845
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5457.236,
+      "position": {
+        "x": 0.9156208,
+        "y": 1.674447,
+        "z": 73.84845
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5485.73145,
+      "position": {
+        "x": 5.416094,
+        "y": 1.674447,
+        "z": 73.84845
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5554.736,
+      "position": {
+        "x": 9.916565,
+        "y": 1.674447,
+        "z": 73.84845
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5664.24854,
+      "position": {
+        "x": 14.4170361,
+        "y": 1.674447,
+        "z": 73.84845
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6004.79932,
+      "position": {
+        "x": 23.4179821,
+        "y": 1.674447,
+        "z": 73.84845
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6604.22949,
+      "position": {
+        "x": -21.5867367,
+        "y": 1.674447,
+        "z": 78.32904
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7326.226,
+      "position": {
+        "x": -21.5867348,
+        "y": 1.674447,
+        "z": 82.80963
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8088.374,
+      "position": {
+        "x": -21.5867348,
+        "y": 1.674447,
+        "z": 87.29022
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6430.212,
+      "position": {
+        "x": -17.0871162,
+        "y": 1.674447,
+        "z": 78.32904
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6296.6875,
+      "position": {
+        "x": -12.5874949,
+        "y": 1.674447,
+        "z": 78.32904
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6203.656,
+      "position": {
+        "x": -8.087873,
+        "y": 1.674447,
+        "z": 78.32904
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6151.11768,
+      "position": {
+        "x": -3.588253,
+        "y": 1.674447,
+        "z": 78.32904
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6139.07275,
+      "position": {
+        "x": 0.9113674,
+        "y": 1.674447,
+        "z": 78.32904
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6236.4624,
+      "position": {
+        "x": 9.91061,
+        "y": 1.674447,
+        "z": 78.32904
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6167.521,
+      "position": {
+        "x": 5.41098976,
+        "y": 1.674447,
+        "z": 78.32904
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6345.897,
+      "position": {
+        "x": 14.4102306,
+        "y": 1.674447,
+        "z": 78.32904
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6495.82471,
+      "position": {
+        "x": 18.90985,
+        "y": 1.674447,
+        "z": 78.32904
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6686.24561,
+      "position": {
+        "x": 23.4094677,
+        "y": 1.674447,
+        "z": 78.32904
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7152.23535,
+      "position": {
+        "x": -17.0879021,
+        "y": 1.674447,
+        "z": 82.80963
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7018.72363,
+      "position": {
+        "x": -12.5890684,
+        "y": 1.674447,
+        "z": 82.80963
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6925.691,
+      "position": {
+        "x": -8.090235,
+        "y": 1.674447,
+        "z": 82.80963
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6873.137,
+      "position": {
+        "x": -3.591402,
+        "y": 1.674447,
+        "z": 82.80963
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6861.0625,
+      "position": {
+        "x": 0.907430649,
+        "y": 1.674447,
+        "z": 82.80963
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6889.46631,
+      "position": {
+        "x": 5.40626526,
+        "y": 1.674447,
+        "z": 82.80963
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6958.34961,
+      "position": {
+        "x": 9.905098,
+        "y": 1.674447,
+        "z": 82.80963
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7067.712,
+      "position": {
+        "x": 14.4039307,
+        "y": 1.674447,
+        "z": 82.80963
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7217.553,
+      "position": {
+        "x": 18.9027634,
+        "y": 1.674447,
+        "z": 82.80963
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7407.87354,
+      "position": {
+        "x": 23.4015961,
+        "y": 1.674447,
+        "z": 82.80963
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7914.41943,
+      "position": {
+        "x": -17.0889568,
+        "y": 1.674447,
+        "z": 87.29022
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7780.92432,
+      "position": {
+        "x": -12.5911779,
+        "y": 1.674447,
+        "z": 87.29022
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7687.88965,
+      "position": {
+        "x": -8.093399,
+        "y": 1.674447,
+        "z": 87.29022
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7635.31543,
+      "position": {
+        "x": -3.595621,
+        "y": 1.674447,
+        "z": 87.29022
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7623.20068,
+      "position": {
+        "x": 0.90215683,
+        "y": 1.674447,
+        "z": 87.29022
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7651.546,
+      "position": {
+        "x": 5.39993668,
+        "y": 1.674447,
+        "z": 87.29022
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7720.35156,
+      "position": {
+        "x": 9.897715,
+        "y": 1.674447,
+        "z": 87.29022
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7829.617,
+      "position": {
+        "x": 14.3954926,
+        "y": 1.674447,
+        "z": 87.29022
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8169.52832,
+      "position": {
+        "x": 23.3910522,
+        "y": 1.674447,
+        "z": 87.29022
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5832.373,
+      "position": {
+        "x": -20.6997166,
+        "y": 7.243456,
+        "z": 73.15345
+      },
+      "rotation": {
+        "x": -3.10125934E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -3.10125934E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 6052.003,
+      "position": {
+        "x": -21.1163387,
+        "y": 7.23368835,
+        "z": 74.52367
+      },
+      "rotation": {
+        "x": 0.50000006,
+        "y": 0.5,
+        "z": -0.5,
+        "w": 0.50000006
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 6048.19873,
+      "position": {
+        "x": -22.50012,
+        "y": 7.2288456,
+        "z": 74.09242
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5922.12061,
+      "position": {
+        "x": -21.580616,
+        "y": 1.674447,
+        "z": 73.84845
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 5378.06055,
+      "position": {
+        "x": -23.5640926,
+        "y": 5.18942165,
+        "z": 69.2521744
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071068,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5664.774,
+      "position": {
+        "x": -16.1517487,
+        "y": 7.243456,
+        "z": 73.15345
+      },
+      "rotation": {
+        "x": -3.10125934E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -3.10125934E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5539.31152,
+      "position": {
+        "x": -11.636858,
+        "y": 7.243456,
+        "z": 73.15345
+      },
+      "rotation": {
+        "x": -3.10125934E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -3.10125934E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5456.053,
+      "position": {
+        "x": -7.222067,
+        "y": 7.243456,
+        "z": 73.15345
+      },
+      "rotation": {
+        "x": -3.10125934E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -3.10125934E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5411.01563,
+      "position": {
+        "x": -2.66850281,
+        "y": 7.243456,
+        "z": 73.15345
+      },
+      "rotation": {
+        "x": -3.10125934E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -3.10125934E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5520.802,
+      "position": {
+        "x": 10.8123369,
+        "y": 7.243456,
+        "z": 73.15345
+      },
+      "rotation": {
+        "x": -3.10125934E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -3.10125934E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 5393.35742,
+      "position": {
+        "x": 25.6087646,
+        "y": 5.21045876,
+        "z": 68.6323547
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 0.7071068,
+        "z": -1.510064E-08,
+        "w": -1.510064E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5814.119,
+      "position": {
+        "x": 18.9135361,
+        "y": 1.674447,
+        "z": 73.84845
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5443.895,
+      "position": {
+        "x": 6.324551,
+        "y": 7.243456,
+        "z": 73.15345
+      },
+      "rotation": {
+        "x": -3.10125934E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -3.10125934E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5637.989,
+      "position": {
+        "x": 15.3001251,
+        "y": 7.243456,
+        "z": 73.15345
+      },
+      "rotation": {
+        "x": -3.10125934E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -3.10125934E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5795.45654,
+      "position": {
+        "x": 19.7879124,
+        "y": 7.243456,
+        "z": 73.15345
+      },
+      "rotation": {
+        "x": -3.10125934E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -3.10125934E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5993.20459,
+      "position": {
+        "x": 24.2756977,
+        "y": 7.243456,
+        "z": 73.15345
+      },
+      "rotation": {
+        "x": -3.10125934E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -3.10125934E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5880.889,
+      "position": {
+        "x": -16.5766735,
+        "y": 7.233688,
+        "z": 74.52367
+      },
+      "rotation": {
+        "x": 0.50000006,
+        "y": 0.5,
+        "z": -0.5,
+        "w": 0.50000006
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5752.82959,
+      "position": {
+        "x": -12.0568037,
+        "y": 7.22060776,
+        "z": 74.53406
+      },
+      "rotation": {
+        "x": 0.49999994,
+        "y": 0.50000006,
+        "z": -0.50000006,
+        "w": 0.49999994
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5664.93652,
+      "position": {
+        "x": -7.6461134,
+        "y": 7.20754766,
+        "z": 74.52869
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.50000006,
+        "z": -0.50000006,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5616.034,
+      "position": {
+        "x": -3.09199524,
+        "y": 7.207547,
+        "z": 74.52869
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.50000006,
+        "z": -0.50000006,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5864.41553,
+      "position": {
+        "x": -17.95752,
+        "y": 7.2288456,
+        "z": 74.09242
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5641.306,
+      "position": {
+        "x": 5.9054203,
+        "y": 7.194446,
+        "z": 74.52967
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5714.27051,
+      "position": {
+        "x": 10.3845348,
+        "y": 7.194446,
+        "z": 74.52967
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5829.46436,
+      "position": {
+        "x": 14.8776875,
+        "y": 7.24807358,
+        "z": 74.53579
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5983.2666,
+      "position": {
+        "x": 19.3703537,
+        "y": 7.238681,
+        "z": 74.5362854
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 6176.95166,
+      "position": {
+        "x": 23.8566132,
+        "y": 7.24804974,
+        "z": 74.5337448
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5648.37,
+      "position": {
+        "x": -17.541605,
+        "y": 7.22610664,
+        "z": 72.7217
+      },
+      "rotation": {
+        "x": -0.50000006,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.50000006
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5511.58643,
+      "position": {
+        "x": -13.0235291,
+        "y": 7.213042,
+        "z": 72.73202
+      },
+      "rotation": {
+        "x": -0.50000006,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.50000006
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5416.148,
+      "position": {
+        "x": -8.62333,
+        "y": 7.25678825,
+        "z": 72.72637
+      },
+      "rotation": {
+        "x": -0.49999994,
+        "y": 0.50000006,
+        "z": -0.50000006,
+        "w": -0.49999994
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5358.3584,
+      "position": {
+        "x": -4.07092953,
+        "y": 7.25678825,
+        "z": 72.72637
+      },
+      "rotation": {
+        "x": -0.49999994,
+        "y": 0.50000006,
+        "z": -0.50000006,
+        "w": -0.49999994
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5366.26172,
+      "position": {
+        "x": 4.947321,
+        "y": 7.25678825,
+        "z": 72.72637
+      },
+      "rotation": {
+        "x": -0.49999994,
+        "y": 0.50000006,
+        "z": -0.50000006,
+        "w": -0.49999994
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5430.044,
+      "position": {
+        "x": 9.43287,
+        "y": 7.243711,
+        "z": 72.72272
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.50000006,
+        "z": -0.50000006,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5535.646,
+      "position": {
+        "x": 13.9169579,
+        "y": 7.24371338,
+        "z": 72.7289
+      },
+      "rotation": {
+        "x": -0.5000001,
+        "y": 0.49999994,
+        "z": -0.49999994,
+        "w": -0.5000001
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5680.97559,
+      "position": {
+        "x": 18.4044971,
+        "y": 7.243721,
+        "z": 72.7308655
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5867.846,
+      "position": {
+        "x": 22.89552,
+        "y": 7.2549963,
+        "z": 72.7393
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5724.48828,
+      "position": {
+        "x": -13.44358,
+        "y": 7.20269871,
+        "z": 74.1072159
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": -9.685194E-11,
+        "z": 9.685194E-11,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5624.80127,
+      "position": {
+        "x": -9.03082752,
+        "y": 7.20266867,
+        "z": 74.10376
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": -1.16152357E-07,
+        "z": 1.16152357E-07,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5567.83154,
+      "position": {
+        "x": -4.491033,
+        "y": 7.215792,
+        "z": 74.13228
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 8.595479E-10,
+        "z": -8.595479E-10,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5568.1377,
+      "position": {
+        "x": 4.52498674,
+        "y": 7.215792,
+        "z": 74.13228
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 8.595479E-10,
+        "z": -8.595479E-10,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5628.7207,
+      "position": {
+        "x": 9.003241,
+        "y": 7.215792,
+        "z": 74.13228
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 8.595479E-10,
+        "z": -8.595479E-10,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5725.84131,
+      "position": {
+        "x": 13.4860373,
+        "y": 7.22139549,
+        "z": 74.10681
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": -4.25900879E-08,
+        "z": 4.25900879E-08,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 5869.05273,
+      "position": {
+        "x": 17.9862862,
+        "y": 7.24137926,
+        "z": 74.11551
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": -1.04314912E-08,
+        "z": 1.04314912E-08,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 6049.925,
+      "position": {
+        "x": 22.48033,
+        "y": 7.24893856,
+        "z": 74.1081161
+      },
+      "rotation": {
+        "x": -0.7071068,
+        "y": -5.13337035E-08,
+        "z": 5.13337035E-08,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6077.596,
+      "position": {
+        "x": 23.45652,
+        "y": 7.220237,
+        "z": 73.99497
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5887.696,
+      "position": {
+        "x": 18.98178,
+        "y": 7.220237,
+        "z": 73.99497
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5737.842,
+      "position": {
+        "x": 14.5070381,
+        "y": 7.220237,
+        "z": 73.99497
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5628.03564,
+      "position": {
+        "x": 10.0322971,
+        "y": 7.220237,
+        "z": 73.99498
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5558.275,
+      "position": {
+        "x": 5.557556,
+        "y": 7.220237,
+        "z": 73.99498
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5528.561,
+      "position": {
+        "x": 1.08281517,
+        "y": 7.220237,
+        "z": 73.99498
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5538.894,
+      "position": {
+        "x": -3.39192581,
+        "y": 7.220237,
+        "z": 73.99498
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5589.273,
+      "position": {
+        "x": -7.866667,
+        "y": 7.220237,
+        "z": 73.99498
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5679.699,
+      "position": {
+        "x": -12.3414078,
+        "y": 7.220237,
+        "z": 73.99498
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5810.173,
+      "position": {
+        "x": -16.8161469,
+        "y": 7.220237,
+        "z": 73.99499
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5980.692,
+      "position": {
+        "x": -21.2908859,
+        "y": 7.220237,
+        "z": 73.99499
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5929.786,
+      "position": {
+        "x": -21.2985783,
+        "y": 8.856088,
+        "z": 73.46922
+      },
+      "rotation": {
+        "x": -1.641169E-08,
+        "y": 0.923879564,
+        "z": -0.382683456,
+        "w": -2.32847661E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5759.487,
+      "position": {
+        "x": -16.8324013,
+        "y": 8.856088,
+        "z": 73.46922
+      },
+      "rotation": {
+        "x": -1.641169E-08,
+        "y": 0.923879564,
+        "z": -0.382683456,
+        "w": -2.32847661E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5629.08,
+      "position": {
+        "x": -12.3662224,
+        "y": 8.856088,
+        "z": 73.46922
+      },
+      "rotation": {
+        "x": -1.641169E-08,
+        "y": 0.923879564,
+        "z": -0.382683456,
+        "w": -2.32847661E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5538.56738,
+      "position": {
+        "x": -7.90004349,
+        "y": 8.856088,
+        "z": 73.46922
+      },
+      "rotation": {
+        "x": -1.641169E-08,
+        "y": 0.923879564,
+        "z": -0.382683456,
+        "w": -2.32847661E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5487.948,
+      "position": {
+        "x": -3.4338665,
+        "y": 8.856088,
+        "z": 73.46922
+      },
+      "rotation": {
+        "x": -1.641169E-08,
+        "y": 0.923879564,
+        "z": -0.382683456,
+        "w": -2.32847661E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5477.22266,
+      "position": {
+        "x": 1.03231049,
+        "y": 8.856088,
+        "z": 73.46922
+      },
+      "rotation": {
+        "x": -1.641169E-08,
+        "y": 0.923879564,
+        "z": -0.382683456,
+        "w": -2.32847661E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5506.39,
+      "position": {
+        "x": 5.49849129,
+        "y": 8.856088,
+        "z": 73.46922
+      },
+      "rotation": {
+        "x": -1.641169E-08,
+        "y": 0.923879564,
+        "z": -0.382683456,
+        "w": -2.32847661E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5575.45166,
+      "position": {
+        "x": 9.964668,
+        "y": 8.856088,
+        "z": 73.46922
+      },
+      "rotation": {
+        "x": -1.641169E-08,
+        "y": 0.923879564,
+        "z": -0.382683456,
+        "w": -2.32847661E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5684.40625,
+      "position": {
+        "x": 14.4308453,
+        "y": 8.856088,
+        "z": 73.46922
+      },
+      "rotation": {
+        "x": -1.641169E-08,
+        "y": 0.923879564,
+        "z": -0.382683456,
+        "w": -2.32847661E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 5833.25439,
+      "position": {
+        "x": 18.8970242,
+        "y": 8.856089,
+        "z": 73.46922
+      },
+      "rotation": {
+        "x": -1.641169E-08,
+        "y": 0.923879564,
+        "z": -0.382683456,
+        "w": -2.32847661E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6021.996,
+      "position": {
+        "x": 23.363203,
+        "y": 8.856089,
+        "z": 73.46922
+      },
+      "rotation": {
+        "x": -1.641169E-08,
+        "y": 0.923879564,
+        "z": -0.382683456,
+        "w": -2.32847661E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6661.30469,
+      "position": {
+        "x": -21.290884,
+        "y": 7.220237,
+        "z": 78.45936
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6490.041,
+      "position": {
+        "x": -16.7939949,
+        "y": 7.220237,
+        "z": 78.45936
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6359.22168,
+      "position": {
+        "x": -12.2971058,
+        "y": 7.220237,
+        "z": 78.45936
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6268.84473,
+      "position": {
+        "x": -7.80021667,
+        "y": 7.220237,
+        "z": 78.45935
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6218.91357,
+      "position": {
+        "x": -3.30332756,
+        "y": 7.220237,
+        "z": 78.45935
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6209.42627,
+      "position": {
+        "x": 1.19356155,
+        "y": 7.220237,
+        "z": 78.45935
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6240.383,
+      "position": {
+        "x": 5.69045067,
+        "y": 7.220237,
+        "z": 78.45935
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6311.783,
+      "position": {
+        "x": 10.18734,
+        "y": 7.220237,
+        "z": 78.45935
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6423.628,
+      "position": {
+        "x": 14.6842289,
+        "y": 7.220237,
+        "z": 78.45935
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6575.91553,
+      "position": {
+        "x": 19.1811161,
+        "y": 7.220237,
+        "z": 78.45934
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6768.64844,
+      "position": {
+        "x": 23.6780033,
+        "y": 7.220237,
+        "z": 78.45934
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 8521.743,
+      "position": {
+        "x": -23.5640926,
+        "y": 5.18942165,
+        "z": 89.10413
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.7071068,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadLong",
+      "uniqueId": 8518.812,
+      "position": {
+        "x": 25.6087646,
+        "y": 5.21045876,
+        "z": 88.5203552
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 0.7071068,
+        "z": -1.510064E-08,
+        "w": -1.510064E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7102.832,
+      "position": {
+        "x": 23.3950672,
+        "y": 5.083584,
+        "z": 80.80631
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6913.466,
+      "position": {
+        "x": 18.9199028,
+        "y": 5.083584,
+        "z": 80.80631
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6764.15332,
+      "position": {
+        "x": 14.4447365,
+        "y": 5.083584,
+        "z": 80.80631
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6654.89551,
+      "position": {
+        "x": 9.96957,
+        "y": 5.083584,
+        "z": 80.80631
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 6719.3,
+      "position": {
+        "x": 13.1182623,
+        "y": 1.5098635,
+        "z": 80.90075
+      },
+      "rotation": {
+        "x": -0.499505132,
+        "y": -0.4995052,
+        "z": 0.5004944,
+        "w": 0.5004944
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 6888.10938,
+      "position": {
+        "x": 18.5101089,
+        "y": 1.50986385,
+        "z": 80.89008
+      },
+      "rotation": {
+        "x": -0.499505132,
+        "y": -0.4995052,
+        "z": 0.5004944,
+        "w": 0.5004944
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6618.40527,
+      "position": {
+        "x": -7.93109131,
+        "y": 5.083584,
+        "z": 80.80631
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6709.418,
+      "position": {
+        "x": -12.4062557,
+        "y": 5.083584,
+        "z": 80.80631
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6840.48535,
+      "position": {
+        "x": -16.881422,
+        "y": 5.083584,
+        "z": 80.80631
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7011.607,
+      "position": {
+        "x": -21.3565884,
+        "y": 5.083584,
+        "z": 80.80631
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 7115.06348,
+      "position": {
+        "x": 23.9019585,
+        "y": 1.50986409,
+        "z": 80.87942
+      },
+      "rotation": {
+        "x": -0.499505132,
+        "y": -0.4995052,
+        "z": 0.5004944,
+        "w": 0.5004944
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 7400.16064,
+      "position": {
+        "x": 29.2938042,
+        "y": 1.50986445,
+        "z": 80.8687439
+      },
+      "rotation": {
+        "x": -0.499505132,
+        "y": -0.4995052,
+        "z": 0.5004944,
+        "w": 0.5004944
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 6665.967,
+      "position": {
+        "x": 13.0845547,
+        "y": 3.31002021,
+        "z": 80.52208
+      },
+      "rotation": {
+        "x": 0.50000006,
+        "y": -0.50000006,
+        "z": -0.5,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 6835.811,
+      "position": {
+        "x": 18.467535,
+        "y": 3.31002021,
+        "z": 80.52208
+      },
+      "rotation": {
+        "x": 0.50000006,
+        "y": -0.50000006,
+        "z": -0.5,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 7063.6084,
+      "position": {
+        "x": 23.8505173,
+        "y": 3.31002021,
+        "z": 80.52208
+      },
+      "rotation": {
+        "x": 0.50000006,
+        "y": -0.50000006,
+        "z": -0.5,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 6584.26953,
+      "position": {
+        "x": -5.676015,
+        "y": 1.49678564,
+        "z": 80.93091
+      },
+      "rotation": {
+        "x": 0.499999851,
+        "y": 0.499999851,
+        "z": -0.5000002,
+        "w": -0.5000002
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 6674.42627,
+      "position": {
+        "x": -11.0622654,
+        "y": 1.49678564,
+        "z": 80.93091
+      },
+      "rotation": {
+        "x": 0.499999851,
+        "y": 0.499999851,
+        "z": -0.5000002,
+        "w": -0.5000002
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 6822.607,
+      "position": {
+        "x": -16.4485168,
+        "y": 1.49678564,
+        "z": 80.9309158
+      },
+      "rotation": {
+        "x": 0.499999851,
+        "y": 0.499999851,
+        "z": -0.5000002,
+        "w": -0.5000002
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 7028.81055,
+      "position": {
+        "x": -21.8347664,
+        "y": 1.49678564,
+        "z": 80.9309158
+      },
+      "rotation": {
+        "x": 0.499999851,
+        "y": 0.499999851,
+        "z": -0.5000002,
+        "w": -0.5000002
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 6527.131,
+      "position": {
+        "x": -5.689419,
+        "y": 3.31002021,
+        "z": 80.52208
+      },
+      "rotation": {
+        "x": 0.50000006,
+        "y": -0.50000006,
+        "z": -0.5,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 6617.08057,
+      "position": {
+        "x": -11.0597992,
+        "y": 3.31002021,
+        "z": 80.52208
+      },
+      "rotation": {
+        "x": 0.50000006,
+        "y": -0.50000006,
+        "z": -0.5,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 6764.7124,
+      "position": {
+        "x": -16.43018,
+        "y": 3.31002021,
+        "z": 80.52208
+      },
+      "rotation": {
+        "x": 0.50000006,
+        "y": -0.50000006,
+        "z": -0.5,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 6970.026,
+      "position": {
+        "x": -21.8005619,
+        "y": 3.31002021,
+        "z": 80.52208
+      },
+      "rotation": {
+        "x": 0.50000006,
+        "y": -0.50000006,
+        "z": -0.5,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6517.01172,
+      "position": {
+        "x": -21.3045654,
+        "y": 10.3980618,
+        "z": 77.16869
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6346.7124,
+      "position": {
+        "x": -16.84,
+        "y": 10.3980618,
+        "z": 77.16869
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6216.27832,
+      "position": {
+        "x": -12.3754349,
+        "y": 10.3980618,
+        "z": 77.16869
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6125.709,
+      "position": {
+        "x": -7.9108696,
+        "y": 10.3980618,
+        "z": 77.16869
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6075.00244,
+      "position": {
+        "x": -3.44630432,
+        "y": 10.3980618,
+        "z": 77.1686859
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6064.1626,
+      "position": {
+        "x": 1.018261,
+        "y": 10.3980618,
+        "z": 77.1686859
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6093.187,
+      "position": {
+        "x": 5.482826,
+        "y": 10.3980618,
+        "z": 77.1686859
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6162.076,
+      "position": {
+        "x": 9.94739151,
+        "y": 10.3980618,
+        "z": 77.1686859
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6270.83,
+      "position": {
+        "x": 14.4119568,
+        "y": 10.3980618,
+        "z": 77.1686859
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6419.44873,
+      "position": {
+        "x": 18.8765221,
+        "y": 10.3980618,
+        "z": 77.1686859
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6607.93164,
+      "position": {
+        "x": 23.3410873,
+        "y": 10.3980618,
+        "z": 77.1686859
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7316.74756,
+      "position": {
+        "x": 23.34109,
+        "y": 10.3980618,
+        "z": 81.63223
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7127.87744,
+      "position": {
+        "x": 18.8662834,
+        "y": 10.3980618,
+        "z": 81.63223
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6979.05566,
+      "position": {
+        "x": 14.3914776,
+        "y": 10.3980618,
+        "z": 81.63223
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6870.28125,
+      "position": {
+        "x": 9.916672,
+        "y": 10.3980618,
+        "z": 81.63223
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6801.556,
+      "position": {
+        "x": 5.441866,
+        "y": 10.3980618,
+        "z": 81.63224
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6772.87744,
+      "position": {
+        "x": 0.9670601,
+        "y": 10.3980618,
+        "z": 81.63224
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6784.24658,
+      "position": {
+        "x": -3.50774574,
+        "y": 10.3980618,
+        "z": 81.63224
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6835.66357,
+      "position": {
+        "x": -7.98255157,
+        "y": 10.3980618,
+        "z": 81.63224
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6927.12842,
+      "position": {
+        "x": -12.4573574,
+        "y": 10.3980618,
+        "z": 81.63224
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7058.64063,
+      "position": {
+        "x": -16.9321651,
+        "y": 10.3980618,
+        "z": 81.63224
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7230.201,
+      "position": {
+        "x": -21.4069729,
+        "y": 10.3980618,
+        "z": 81.63224
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7979.95947,
+      "position": {
+        "x": -21.406971,
+        "y": 10.3980618,
+        "z": 86.10216
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7808.097,
+      "position": {
+        "x": -16.923233,
+        "y": 10.3980618,
+        "z": 86.10216
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7676.44238,
+      "position": {
+        "x": -12.4394951,
+        "y": 10.3980618,
+        "z": 86.10216
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7584.995,
+      "position": {
+        "x": -7.955757,
+        "y": 10.3980618,
+        "z": 86.10216
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7533.755,
+      "position": {
+        "x": -3.4720192,
+        "y": 10.3980618,
+        "z": 86.10215
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7522.723,
+      "position": {
+        "x": 1.01171875,
+        "y": 10.3980618,
+        "z": 86.10215
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7551.9,
+      "position": {
+        "x": 5.4954567,
+        "y": 10.3980618,
+        "z": 86.10215
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7621.284,
+      "position": {
+        "x": 9.979195,
+        "y": 10.3980618,
+        "z": 86.10215
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7730.876,
+      "position": {
+        "x": 14.4629326,
+        "y": 10.3980618,
+        "z": 86.10215
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7880.67627,
+      "position": {
+        "x": 18.94667,
+        "y": 10.3980618,
+        "z": 86.10215
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8070.68359,
+      "position": {
+        "x": 23.4304085,
+        "y": 10.3980618,
+        "z": 86.10215
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.192527E-07
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7219.13232,
+      "position": {
+        "x": 0.97773385,
+        "y": 12.75048,
+        "z": 83.99763
+      },
+      "rotation": {
+        "x": -6.140473E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -6.140473E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7247.921,
+      "position": {
+        "x": 5.453863,
+        "y": 12.75048,
+        "z": 83.99763
+      },
+      "rotation": {
+        "x": -6.140473E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -6.140473E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7230.43,
+      "position": {
+        "x": -3.50055957,
+        "y": 12.75048,
+        "z": 83.99763
+      },
+      "rotation": {
+        "x": -6.140473E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -6.140473E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7532.385,
+      "position": {
+        "x": -7.231115,
+        "y": 12.737011,
+        "z": 85.54452
+      },
+      "rotation": {
+        "x": -0.2705981,
+        "y": 0.6532815,
+        "z": -0.6532815,
+        "w": -0.2705981
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8141.62061,
+      "position": {
+        "x": -10.405859,
+        "y": 12.737011,
+        "z": 88.71926
+      },
+      "rotation": {
+        "x": -0.2705981,
+        "y": 0.6532815,
+        "z": -0.6532815,
+        "w": -0.2705981
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8791.172,
+      "position": {
+        "x": -13.5806046,
+        "y": 12.737011,
+        "z": 91.8940048
+      },
+      "rotation": {
+        "x": -0.2705981,
+        "y": 0.6532815,
+        "z": -0.6532815,
+        "w": -0.2705981
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7562.437,
+      "position": {
+        "x": 9.173792,
+        "y": 12.7589493,
+        "z": 85.5306244
+      },
+      "rotation": {
+        "x": 0.270596951,
+        "y": 0.653282,
+        "z": -0.653282,
+        "w": 0.270596951
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8182.42725,
+      "position": {
+        "x": 12.3411732,
+        "y": 12.7589493,
+        "z": 88.69798
+      },
+      "rotation": {
+        "x": 0.270596951,
+        "y": 0.653282,
+        "z": -0.653282,
+        "w": 0.270596951
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8842.547,
+      "position": {
+        "x": 15.5085554,
+        "y": 12.7589493,
+        "z": 91.86534
+      },
+      "rotation": {
+        "x": 0.270596951,
+        "y": 0.653282,
+        "z": -0.653282,
+        "w": 0.270596951
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7380.593,
+      "position": {
+        "x": -21.2908821,
+        "y": 7.220237,
+        "z": 82.91658
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8145.35156,
+      "position": {
+        "x": -21.29088,
+        "y": 7.220237,
+        "z": 87.4066238
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9587.372,
+      "position": {
+        "x": 17.0477657,
+        "y": 12.7468224,
+        "z": 95.57335
+      },
+      "rotation": {
+        "x": 0.49999994,
+        "y": 0.50000006,
+        "z": -0.50000006,
+        "w": 0.49999994
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10681.5537,
+      "position": {
+        "x": -21.2908764,
+        "y": 7.220237,
+        "z": 100.876755
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9795.832,
+      "position": {
+        "x": -21.2908783,
+        "y": 7.220237,
+        "z": 96.38671
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8950.431,
+      "position": {
+        "x": -21.2908783,
+        "y": 7.220237,
+        "z": 91.89667
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10464.5117,
+      "position": {
+        "x": 17.0477676,
+        "y": 12.7468224,
+        "z": 100.057007
+      },
+      "rotation": {
+        "x": 0.49999994,
+        "y": 0.50000006,
+        "z": -0.50000006,
+        "w": 0.49999994
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11381.8584,
+      "position": {
+        "x": 17.0477676,
+        "y": 12.7468224,
+        "z": 104.540665
+      },
+      "rotation": {
+        "x": 0.49999994,
+        "y": 0.50000006,
+        "z": -0.50000006,
+        "w": 0.49999994
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9536.636,
+      "position": {
+        "x": -15.27176,
+        "y": 12.7337551,
+        "z": 95.60994
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7620.33643,
+      "position": {
+        "x": 5.4432354,
+        "y": 16.4691429,
+        "z": 85.55393
+      },
+      "rotation": {
+        "x": -1.67465029E-08,
+        "y": 0.9238795,
+        "z": -0.382683456,
+        "w": -4.15527E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11607.5957,
+      "position": {
+        "x": -21.2908745,
+        "y": 7.220237,
+        "z": 105.3668
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10414.6992,
+      "position": {
+        "x": -15.27176,
+        "y": 12.7337551,
+        "z": 100.096573
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7591.653,
+      "position": {
+        "x": 0.972190857,
+        "y": 16.4691429,
+        "z": 85.55393
+      },
+      "rotation": {
+        "x": -1.67465029E-08,
+        "y": 0.9238795,
+        "z": -0.382683456,
+        "w": -4.15527E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7602.94971,
+      "position": {
+        "x": -3.49885368,
+        "y": 16.4691429,
+        "z": 85.55393
+      },
+      "rotation": {
+        "x": -1.67465029E-08,
+        "y": 0.9238795,
+        "z": -0.382683456,
+        "w": -4.15527E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7840.31348,
+      "position": {
+        "x": 8.078531,
+        "y": 16.45358,
+        "z": 86.62754
+      },
+      "rotation": {
+        "x": 0.146446571,
+        "y": 0.8535535,
+        "z": -0.353553325,
+        "w": 0.3535533
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8460.387,
+      "position": {
+        "x": 11.2462482,
+        "y": 16.45358,
+        "z": 89.79526
+      },
+      "rotation": {
+        "x": 0.146446571,
+        "y": 0.8535535,
+        "z": -0.353553325,
+        "w": 0.3535533
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9120.597,
+      "position": {
+        "x": 14.4139671,
+        "y": 16.45358,
+        "z": 92.9629745
+      },
+      "rotation": {
+        "x": 0.146446571,
+        "y": 0.8535535,
+        "z": -0.353553325,
+        "w": 0.3535533
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7816.148,
+      "position": {
+        "x": -6.144974,
+        "y": 16.4589977,
+        "z": 86.64577
+      },
+      "rotation": {
+        "x": -0.14644663,
+        "y": 0.853553355,
+        "z": -0.353553474,
+        "w": -0.353553355
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8421.744,
+      "position": {
+        "x": -9.300877,
+        "y": 16.4589977,
+        "z": 89.80167
+      },
+      "rotation": {
+        "x": -0.14644663,
+        "y": 0.853553355,
+        "z": -0.353553474,
+        "w": -0.353553355
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9067.18,
+      "position": {
+        "x": -12.4567757,
+        "y": 16.4589977,
+        "z": 92.9575653
+      },
+      "rotation": {
+        "x": -0.14644663,
+        "y": 0.853553355,
+        "z": -0.353553474,
+        "w": -0.353553355
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9642.818,
+      "position": {
+        "x": 15.5010138,
+        "y": 16.4515514,
+        "z": 95.56089
+      },
+      "rotation": {
+        "x": 0.270598084,
+        "y": 0.6532815,
+        "z": -0.270598084,
+        "w": 0.6532815
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10518.4551,
+      "position": {
+        "x": 15.5010147,
+        "y": 16.4515514,
+        "z": 100.0376
+      },
+      "rotation": {
+        "x": 0.270598084,
+        "y": 0.6532815,
+        "z": -0.270598084,
+        "w": 0.6532815
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11434.1748,
+      "position": {
+        "x": 15.5010147,
+        "y": 16.4515514,
+        "z": 104.514305
+      },
+      "rotation": {
+        "x": 0.270598084,
+        "y": 0.6532815,
+        "z": -0.270598084,
+        "w": 0.6532815
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9594.417,
+      "position": {
+        "x": -13.564496,
+        "y": 16.4387417,
+        "z": 95.60434
+      },
+      "rotation": {
+        "x": -0.270598084,
+        "y": 0.6532815,
+        "z": -0.270598084,
+        "w": -0.6532815
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10468.6553,
+      "position": {
+        "x": -13.564497,
+        "y": 16.4387417,
+        "z": 100.072113
+      },
+      "rotation": {
+        "x": -0.270598084,
+        "y": 0.6532815,
+        "z": -0.270598084,
+        "w": -0.6532815
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11382.8154,
+      "position": {
+        "x": -13.564497,
+        "y": 16.4387417,
+        "z": 104.539886
+      },
+      "rotation": {
+        "x": -0.270598084,
+        "y": 0.6532815,
+        "z": -0.270598084,
+        "w": -0.6532815
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11333.2021,
+      "position": {
+        "x": -15.27176,
+        "y": 12.7337551,
+        "z": 104.584068
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9207.392,
+      "position": {
+        "x": 0.938841343,
+        "y": 20.3671856,
+        "z": 93.764
+      },
+      "rotation": {
+        "x": -3.01880654E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -3.01880654E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9901.414,
+      "position": {
+        "x": 0.93781215,
+        "y": 28.56284,
+        "z": 95.31369
+      },
+      "rotation": {
+        "x": -6.525474E-09,
+        "y": 0.9238796,
+        "z": -0.382683456,
+        "w": -8.669679E-09
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9740.751,
+      "position": {
+        "x": -21.5867348,
+        "y": 1.674447,
+        "z": 96.2910156
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10627.7,
+      "position": {
+        "x": -21.5867329,
+        "y": 1.674447,
+        "z": 100.791412
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8493.989,
+      "position": {
+        "x": -8.103544,
+        "y": 1.674447,
+        "z": 91.79062
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11555.1563,
+      "position": {
+        "x": -21.5867329,
+        "y": 1.674447,
+        "z": 105.291809
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9518.456,
+      "position": {
+        "x": 4.65707874,
+        "y": 20.3529644,
+        "z": 95.30228
+      },
+      "rotation": {
+        "x": 0.2705981,
+        "y": 0.65328145,
+        "z": -0.65328145,
+        "w": 0.2705981
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8894.309,
+      "position": {
+        "x": -21.5867348,
+        "y": 1.674447,
+        "z": 91.79062
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8441.348,
+      "position": {
+        "x": -3.609148,
+        "y": 1.674447,
+        "z": 91.79062
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8429.105,
+      "position": {
+        "x": 0.8852482,
+        "y": 1.674447,
+        "z": 91.79062
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8720.47,
+      "position": {
+        "x": -17.0923386,
+        "y": 1.674447,
+        "z": 91.79062
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8587.029,
+      "position": {
+        "x": -12.5979414,
+        "y": 1.674447,
+        "z": 91.79062
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9503.213,
+      "position": {
+        "x": -2.77579522,
+        "y": 20.3810539,
+        "z": 95.2896652
+      },
+      "rotation": {
+        "x": -0.270598352,
+        "y": 0.6532814,
+        "z": -0.6532814,
+        "w": -0.270598352
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8457.262,
+      "position": {
+        "x": 5.3796463,
+        "y": 1.674447,
+        "z": 91.79062
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9409.666,
+      "position": {
+        "x": 0.938841343,
+        "y": 24.8414383,
+        "z": 93.764
+      },
+      "rotation": {
+        "x": -3.01880654E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -3.01880654E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10112.3242,
+      "position": {
+        "x": -1.69339752,
+        "y": 28.5616627,
+        "z": 96.40378
+      },
+      "rotation": {
+        "x": -0.1464466,
+        "y": 0.8535534,
+        "z": -0.3535534,
+        "w": -0.353553355
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9720.903,
+      "position": {
+        "x": 4.65707874,
+        "y": 24.8332539,
+        "z": 95.30228
+      },
+      "rotation": {
+        "x": 0.2705981,
+        "y": 0.65328145,
+        "z": -0.65328145,
+        "w": 0.2705981
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10119.6934,
+      "position": {
+        "x": 3.54710984,
+        "y": 28.53328,
+        "z": 96.40002
+      },
+      "rotation": {
+        "x": 0.14644663,
+        "y": 0.8535534,
+        "z": -0.353553444,
+        "w": 0.353553444
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9705.109,
+      "position": {
+        "x": -2.77579522,
+        "y": 24.8451958,
+        "z": 95.2896652
+      },
+      "rotation": {
+        "x": -0.270598352,
+        "y": 0.6532814,
+        "z": -0.6532814,
+        "w": -0.270598352
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8525.818,
+      "position": {
+        "x": 9.87404251,
+        "y": 1.674447,
+        "z": 91.79062
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8634.773,
+      "position": {
+        "x": 14.3684387,
+        "y": 1.674447,
+        "z": 91.79062
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8784.128,
+      "position": {
+        "x": 18.8628349,
+        "y": 1.674447,
+        "z": 91.79062
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8973.882,
+      "position": {
+        "x": 23.3572311,
+        "y": 1.674447,
+        "z": 91.79062
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 7152.498,
+      "position": {
+        "x": 25.63071,
+        "y": 3.302148,
+        "z": 80.52739
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": -0.5,
+        "z": -0.5,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7979.27441,
+      "position": {
+        "x": 18.8914719,
+        "y": 1.674447,
+        "z": 87.29022
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9568.033,
+      "position": {
+        "x": -17.1251259,
+        "y": 1.674447,
+        "z": 96.2910156
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9435.128,
+      "position": {
+        "x": -12.663516,
+        "y": 1.674447,
+        "z": 96.2910156
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9342.035,
+      "position": {
+        "x": -8.201906,
+        "y": 1.674447,
+        "z": 96.2910156
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9288.754,
+      "position": {
+        "x": -3.74029732,
+        "y": 1.674447,
+        "z": 96.2910156
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9275.284,
+      "position": {
+        "x": 0.721311569,
+        "y": 1.674447,
+        "z": 96.2910156
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9301.626,
+      "position": {
+        "x": 5.18292236,
+        "y": 1.674447,
+        "z": 96.2910156
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9367.78,
+      "position": {
+        "x": 9.644531,
+        "y": 1.674447,
+        "z": 96.2910156
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9473.747,
+      "position": {
+        "x": 14.10614,
+        "y": 1.674447,
+        "z": 96.2910156
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9619.525,
+      "position": {
+        "x": 18.567749,
+        "y": 1.674447,
+        "z": 96.2910156
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9805.115,
+      "position": {
+        "x": 23.0293579,
+        "y": 1.674447,
+        "z": 96.2910156
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10030.5156,
+      "position": {
+        "x": 27.49097,
+        "y": 1.674447,
+        "z": 96.29101
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10454.86,
+      "position": {
+        "x": -17.1215477,
+        "y": 1.674447,
+        "z": 100.791412
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10321.8965,
+      "position": {
+        "x": -12.6563616,
+        "y": 1.674447,
+        "z": 100.791412
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10228.8086,
+      "position": {
+        "x": -8.191175,
+        "y": 1.674447,
+        "z": 100.791412
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10175.5957,
+      "position": {
+        "x": -3.7259903,
+        "y": 1.674447,
+        "z": 100.791412
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10162.26,
+      "position": {
+        "x": 0.73919487,
+        "y": 1.674447,
+        "z": 100.791412
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10188.7988,
+      "position": {
+        "x": 5.204382,
+        "y": 1.674447,
+        "z": 100.791412
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10255.2139,
+      "position": {
+        "x": 9.669567,
+        "y": 1.674447,
+        "z": 100.791412
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10361.5039,
+      "position": {
+        "x": 14.1347523,
+        "y": 1.674447,
+        "z": 100.791412
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10507.6709,
+      "position": {
+        "x": 18.59994,
+        "y": 1.674447,
+        "z": 100.791412
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10693.7129,
+      "position": {
+        "x": 23.0651264,
+        "y": 1.674447,
+        "z": 100.791412
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10919.6289,
+      "position": {
+        "x": 27.5303173,
+        "y": 1.674447,
+        "z": 100.791405
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11381.7813,
+      "position": {
+        "x": -17.105917,
+        "y": 1.674447,
+        "z": 105.291809
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11248.5625,
+      "position": {
+        "x": -12.6251,
+        "y": 1.674447,
+        "z": 105.291809
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11155.498,
+      "position": {
+        "x": -8.144283,
+        "y": 1.674447,
+        "z": 105.291809
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11102.59,
+      "position": {
+        "x": -3.66346741,
+        "y": 1.674447,
+        "z": 105.291809
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11089.8369,
+      "position": {
+        "x": 0.8173485,
+        "y": 1.674447,
+        "z": 105.291809
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11117.2393,
+      "position": {
+        "x": 5.29816628,
+        "y": 1.674447,
+        "z": 105.291809
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11184.7979,
+      "position": {
+        "x": 9.778982,
+        "y": 1.674447,
+        "z": 105.291809
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11292.5107,
+      "position": {
+        "x": 14.259798,
+        "y": 1.674447,
+        "z": 105.291809
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11440.38,
+      "position": {
+        "x": 18.7406139,
+        "y": 1.674447,
+        "z": 105.291809
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11628.4043,
+      "position": {
+        "x": 23.22143,
+        "y": 1.674447,
+        "z": 105.291809
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11856.582,
+      "position": {
+        "x": 27.70225,
+        "y": 1.674447,
+        "z": 105.2918
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7550.79834,
+      "position": {
+        "x": 25.6699772,
+        "y": 5.085005,
+        "z": 82.86129
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8315.601,
+      "position": {
+        "x": 25.6699772,
+        "y": 5.085005,
+        "z": 87.35442
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9120.778,
+      "position": {
+        "x": 25.6699772,
+        "y": 5.085005,
+        "z": 91.84756
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9966.333,
+      "position": {
+        "x": 25.6699772,
+        "y": 5.085005,
+        "z": 96.34069
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10852.2646,
+      "position": {
+        "x": 25.6699772,
+        "y": 5.085005,
+        "z": 100.833824
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11778.5723,
+      "position": {
+        "x": 25.6699772,
+        "y": 5.085005,
+        "z": 105.326958
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 8036.13965,
+      "position": {
+        "x": 25.8474617,
+        "y": 3.30454445,
+        "z": 85.7737045
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": -0.7071068,
+        "z": -3.02309253E-08,
+        "w": 3.02309253E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 8989.992,
+      "position": {
+        "x": 25.8474617,
+        "y": 3.30454445,
+        "z": 91.16458
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": -0.7071068,
+        "z": -3.02309253E-08,
+        "w": 3.02309253E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 10001.9678,
+      "position": {
+        "x": 25.8474617,
+        "y": 3.30454445,
+        "z": 96.55546
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": -0.7071068,
+        "z": -3.02309253E-08,
+        "w": 3.02309253E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 11072.0674,
+      "position": {
+        "x": 25.8474636,
+        "y": 3.30454445,
+        "z": 101.946335
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": -0.7071068,
+        "z": -3.02309253E-08,
+        "w": 3.02309253E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 12200.29,
+      "position": {
+        "x": 25.8474636,
+        "y": 3.30454445,
+        "z": 107.337219
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": -0.7071068,
+        "z": -3.02309253E-08,
+        "w": 3.02309253E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 13386.6357,
+      "position": {
+        "x": 25.8474636,
+        "y": 3.30454445,
+        "z": 112.728096
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": -0.7071068,
+        "z": -3.02309253E-08,
+        "w": 3.02309253E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 12173.5918,
+      "position": {
+        "x": 23.3950672,
+        "y": 5.08358765,
+        "z": 107.705246
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 12453.3154,
+      "position": {
+        "x": 28.7830753,
+        "y": 1.51189852,
+        "z": 107.808
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11984.0771,
+      "position": {
+        "x": 18.91598,
+        "y": 5.08358765,
+        "z": 107.705246
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11834.6865,
+      "position": {
+        "x": 14.43689,
+        "y": 5.08358765,
+        "z": 107.705246
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11725.4209,
+      "position": {
+        "x": 9.9578,
+        "y": 5.08358765,
+        "z": 107.705246
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11627.2617,
+      "position": {
+        "x": 0.999624252,
+        "y": 5.08358765,
+        "z": 107.705246
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11638.3691,
+      "position": {
+        "x": -3.47946739,
+        "y": 5.08358765,
+        "z": 107.705246
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11689.6016,
+      "position": {
+        "x": -7.958555,
+        "y": 5.08358765,
+        "z": 107.705246
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11780.958,
+      "position": {
+        "x": -12.4376431,
+        "y": 5.08358765,
+        "z": 107.705246
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11912.4385,
+      "position": {
+        "x": -16.91673,
+        "y": 5.08358765,
+        "z": 107.705246
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 12084.0439,
+      "position": {
+        "x": -21.3958187,
+        "y": 5.08358765,
+        "z": 107.705246
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 12172.0508,
+      "position": {
+        "x": 23.39232,
+        "y": 1.51189852,
+        "z": 107.808
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 11948.9063,
+      "position": {
+        "x": 18.0015659,
+        "y": 1.51189852,
+        "z": 107.808
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 11783.8828,
+      "position": {
+        "x": 12.6108112,
+        "y": 1.51189852,
+        "z": 107.808
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 11676.9795,
+      "position": {
+        "x": 7.22005653,
+        "y": 1.51189852,
+        "z": 107.808
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 11628.1963,
+      "position": {
+        "x": 1.82930183,
+        "y": 1.51189852,
+        "z": 107.808
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 11637.5342,
+      "position": {
+        "x": -3.56145287,
+        "y": 1.51189852,
+        "z": 107.808
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 11704.9922,
+      "position": {
+        "x": -8.952208,
+        "y": 1.51189852,
+        "z": 107.808
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 11830.5713,
+      "position": {
+        "x": -14.3429623,
+        "y": 1.51189852,
+        "z": 107.808
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 12014.27,
+      "position": {
+        "x": -19.733717,
+        "y": 1.51189852,
+        "z": 107.808
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7457.969,
+      "position": {
+        "x": -23.5292149,
+        "y": 5.071908,
+        "z": 82.9374542
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8218.161,
+      "position": {
+        "x": -23.5292149,
+        "y": 5.071908,
+        "z": 87.4003
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9018.186,
+      "position": {
+        "x": -23.5292149,
+        "y": 5.071908,
+        "z": 91.8631439
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9858.045,
+      "position": {
+        "x": -23.5292149,
+        "y": 5.071908,
+        "z": 96.32599
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10737.7373,
+      "position": {
+        "x": -23.5292149,
+        "y": 5.071908,
+        "z": 100.788834
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11657.2646,
+      "position": {
+        "x": -23.5292149,
+        "y": 5.071908,
+        "z": 105.251678
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 8026.421,
+      "position": {
+        "x": -23.8665524,
+        "y": 1.50511551,
+        "z": 86.3397
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 0.7071068,
+        "z": -2.991088E-09,
+        "w": -2.991088E-09
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 8981.73,
+      "position": {
+        "x": -23.8665524,
+        "y": 1.50511551,
+        "z": 91.705246
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 0.7071068,
+        "z": -2.991088E-09,
+        "w": -2.991088E-09
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 9994.617,
+      "position": {
+        "x": -23.8665524,
+        "y": 1.50511551,
+        "z": 97.07079
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 0.7071068,
+        "z": -2.991088E-09,
+        "w": -2.991088E-09
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 11065.082,
+      "position": {
+        "x": -23.8665524,
+        "y": 1.50511551,
+        "z": 102.43634
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 0.7071068,
+        "z": -2.991088E-09,
+        "w": -2.991088E-09
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CatwalkLong",
+      "uniqueId": 12193.127,
+      "position": {
+        "x": -23.8665524,
+        "y": 1.50511551,
+        "z": 107.801895
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 0.7071068,
+        "z": -2.991088E-09,
+        "w": -2.991088E-09
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7209.62451,
+      "position": {
+        "x": -16.80278,
+        "y": 7.220237,
+        "z": 82.91658
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7078.94238,
+      "position": {
+        "x": -12.3146782,
+        "y": 7.220237,
+        "z": 82.91658
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6988.54541,
+      "position": {
+        "x": -7.826576,
+        "y": 7.220237,
+        "z": 82.91657
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6938.43555,
+      "position": {
+        "x": -3.33847427,
+        "y": 7.220237,
+        "z": 82.91657
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6928.612,
+      "position": {
+        "x": 1.14962769,
+        "y": 7.220237,
+        "z": 82.91657
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 6959.074,
+      "position": {
+        "x": 5.63772964,
+        "y": 7.220237,
+        "z": 82.91657
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7029.821,
+      "position": {
+        "x": 10.1258316,
+        "y": 7.220237,
+        "z": 82.9165649
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7140.85547,
+      "position": {
+        "x": 14.6139336,
+        "y": 7.220237,
+        "z": 82.9165649
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7292.17627,
+      "position": {
+        "x": 19.1020355,
+        "y": 7.220237,
+        "z": 82.9165649
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7483.783,
+      "position": {
+        "x": 23.5901375,
+        "y": 7.220237,
+        "z": 82.9165649
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7974.564,
+      "position": {
+        "x": -16.8081627,
+        "y": 7.220237,
+        "z": 87.4066238
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7843.96631,
+      "position": {
+        "x": -12.3254452,
+        "y": 7.220237,
+        "z": 87.4066238
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7753.55664,
+      "position": {
+        "x": -7.84272766,
+        "y": 7.220237,
+        "z": 87.40662
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7703.338,
+      "position": {
+        "x": -3.36001015,
+        "y": 7.220237,
+        "z": 87.40662
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7693.30859,
+      "position": {
+        "x": 1.12270737,
+        "y": 7.220237,
+        "z": 87.40662
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7723.469,
+      "position": {
+        "x": 5.605425,
+        "y": 7.220237,
+        "z": 87.40662
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7793.819,
+      "position": {
+        "x": 10.0881424,
+        "y": 7.220237,
+        "z": 87.40662
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 7904.3584,
+      "position": {
+        "x": 14.57086,
+        "y": 7.220237,
+        "z": 87.40662
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8055.086,
+      "position": {
+        "x": 19.05358,
+        "y": 7.220237,
+        "z": 87.40661
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8246.004,
+      "position": {
+        "x": 23.5362988,
+        "y": 7.220237,
+        "z": 87.40661
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8779.864,
+      "position": {
+        "x": -16.8147373,
+        "y": 7.220237,
+        "z": 91.89667
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8649.37,
+      "position": {
+        "x": -12.3385963,
+        "y": 7.220237,
+        "z": 91.89667
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8558.946,
+      "position": {
+        "x": -7.86245537,
+        "y": 7.220237,
+        "z": 91.89666
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8508.595,
+      "position": {
+        "x": -3.38631439,
+        "y": 7.220237,
+        "z": 91.89666
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8498.315,
+      "position": {
+        "x": 1.08982658,
+        "y": 7.220237,
+        "z": 91.89666
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8528.107,
+      "position": {
+        "x": 5.56596756,
+        "y": 7.220237,
+        "z": 91.89666
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8597.971,
+      "position": {
+        "x": 10.0421085,
+        "y": 7.220237,
+        "z": 91.89665
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8707.906,
+      "position": {
+        "x": 14.5182495,
+        "y": 7.220237,
+        "z": 91.89665
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 8857.914,
+      "position": {
+        "x": 18.9943924,
+        "y": 7.220237,
+        "z": 91.89665
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9047.993,
+      "position": {
+        "x": 23.4705353,
+        "y": 7.220237,
+        "z": 91.89665
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9625.077,
+      "position": {
+        "x": -16.80914,
+        "y": 7.220237,
+        "z": 96.38671
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9494.495,
+      "position": {
+        "x": -12.3274,
+        "y": 7.220237,
+        "z": 96.38671
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9404.083,
+      "position": {
+        "x": -7.845661,
+        "y": 7.220237,
+        "z": 96.3867
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9353.845,
+      "position": {
+        "x": -3.363922,
+        "y": 7.220237,
+        "z": 96.3867
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9343.777,
+      "position": {
+        "x": 1.11781693,
+        "y": 7.220237,
+        "z": 96.3867
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9373.884,
+      "position": {
+        "x": 5.599556,
+        "y": 7.220237,
+        "z": 96.3867
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9444.161,
+      "position": {
+        "x": 10.081295,
+        "y": 7.220237,
+        "z": 96.3867
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9554.61,
+      "position": {
+        "x": 14.5630341,
+        "y": 7.220237,
+        "z": 96.3867
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9705.23,
+      "position": {
+        "x": 19.0447731,
+        "y": 7.220237,
+        "z": 96.3866959
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 9896.024,
+      "position": {
+        "x": 23.5265121,
+        "y": 7.220237,
+        "z": 96.3866959
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10510.8252,
+      "position": {
+        "x": -16.809906,
+        "y": 7.220237,
+        "z": 100.876755
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10380.2549,
+      "position": {
+        "x": -12.3289356,
+        "y": 7.220237,
+        "z": 100.876755
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10289.8408,
+      "position": {
+        "x": -7.84796524,
+        "y": 7.220237,
+        "z": 100.876747
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10239.5869,
+      "position": {
+        "x": -3.36699486,
+        "y": 7.220237,
+        "z": 100.876747
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10229.4912,
+      "position": {
+        "x": 1.11397552,
+        "y": 7.220237,
+        "z": 100.876747
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10259.5537,
+      "position": {
+        "x": 5.594946,
+        "y": 7.220237,
+        "z": 100.876747
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10329.7725,
+      "position": {
+        "x": 10.0759163,
+        "y": 7.220237,
+        "z": 100.87674
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10440.1514,
+      "position": {
+        "x": 14.5568867,
+        "y": 7.220237,
+        "z": 100.87674
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10590.6885,
+      "position": {
+        "x": 19.037859,
+        "y": 7.220237,
+        "z": 100.87674
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 10781.3838,
+      "position": {
+        "x": 23.5188313,
+        "y": 7.220237,
+        "z": 100.87674
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11436.834,
+      "position": {
+        "x": -16.8089142,
+        "y": 7.220237,
+        "z": 105.3668
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11306.248,
+      "position": {
+        "x": -12.3269539,
+        "y": 7.220237,
+        "z": 105.3668
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11215.8359,
+      "position": {
+        "x": -7.84499359,
+        "y": 7.220237,
+        "z": 105.366791
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11165.6016,
+      "position": {
+        "x": -3.36303329,
+        "y": 7.220237,
+        "z": 105.366791
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11155.5439,
+      "position": {
+        "x": 1.118927,
+        "y": 7.220237,
+        "z": 105.366791
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11185.6621,
+      "position": {
+        "x": 5.6008873,
+        "y": 7.220237,
+        "z": 105.366791
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11255.9561,
+      "position": {
+        "x": 10.0828476,
+        "y": 7.220237,
+        "z": 105.366791
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11366.4258,
+      "position": {
+        "x": 14.5648079,
+        "y": 7.220237,
+        "z": 105.366791
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11517.07,
+      "position": {
+        "x": 19.0467682,
+        "y": 7.220237,
+        "z": 105.366783
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11707.8926,
+      "position": {
+        "x": 23.5287285,
+        "y": 7.220237,
+        "z": 105.366783
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071069,
+        "z": 0.0,
+        "w": 0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Wall2_13",
+      "uniqueId": 5631.071,
+      "position": {
+        "x": 2.58988261,
+        "y": 1.59148574,
+        "z": 74.97887
+      },
+      "rotation": {
+        "x": 0.499999821,
+        "y": -0.5000002,
+        "z": -0.5000002,
+        "w": -0.499999821
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Wall2_13",
+      "uniqueId": 6674.393,
+      "position": {
+        "x": 2.58988738,
+        "y": 1.59148574,
+        "z": 81.64039
+      },
+      "rotation": {
+        "x": 0.499999821,
+        "y": -0.5000002,
+        "z": -0.5000002,
+        "w": -0.499999821
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Wall2_13",
+      "uniqueId": 7806.468,
+      "position": {
+        "x": 2.58989215,
+        "y": 1.59148574,
+        "z": 88.30191
+      },
+      "rotation": {
+        "x": 0.499999821,
+        "y": -0.5000002,
+        "z": -0.5000002,
+        "w": -0.499999821
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 8837.783,
+      "position": {
+        "x": 0.745162964,
+        "y": 2.33760214,
+        "z": 93.97746
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071065,
+        "z": 0.0,
+        "w": 0.7071072
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 8864.616,
+      "position": {
+        "x": 5.23334455,
+        "y": 2.33760214,
+        "z": 93.97746
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071065,
+        "z": 0.0,
+        "w": 0.7071072
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 8850.828,
+      "position": {
+        "x": -3.68784332,
+        "y": 2.33760214,
+        "z": 93.97746
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071065,
+        "z": 0.0,
+        "w": 0.7071072
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 9713.993,
+      "position": {
+        "x": -3.68784714,
+        "y": 2.33760214,
+        "z": 98.46283
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071065,
+        "z": 0.0,
+        "w": 0.7071072
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 10617.3955,
+      "position": {
+        "x": -3.687851,
+        "y": 2.33760214,
+        "z": 102.9482
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071065,
+        "z": 0.0,
+        "w": 0.7071072
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 10604.417,
+      "position": {
+        "x": 0.7886081,
+        "y": 2.33760214,
+        "z": 102.9482
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071065,
+        "z": 0.0,
+        "w": 0.7071072
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 10631.5186,
+      "position": {
+        "x": 5.265068,
+        "y": 2.33760214,
+        "z": 102.948204
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071065,
+        "z": 0.0,
+        "w": 0.7071072
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 9701.021,
+      "position": {
+        "x": 0.792768955,
+        "y": 2.33760214,
+        "z": 98.46283
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071065,
+        "z": 0.0,
+        "w": 0.7071072
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 9728.204,
+      "position": {
+        "x": 5.273386,
+        "y": 2.33760214,
+        "z": 98.46284
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071065,
+        "z": 0.0,
+        "w": 0.7071072
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 8458.972,
+      "position": {
+        "x": 5.21502924,
+        "y": 0.201460749,
+        "z": 91.82448
+      },
+      "rotation": {
+        "x": -5.46976224E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -5.46976224E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 8432.358,
+      "position": {
+        "x": 0.763901234,
+        "y": 0.201460749,
+        "z": 91.82448
+      },
+      "rotation": {
+        "x": -5.46976224E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -5.46976224E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 8445.371,
+      "position": {
+        "x": -3.68722868,
+        "y": 0.201460749,
+        "z": 91.82448
+      },
+      "rotation": {
+        "x": -5.46976224E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -5.46976224E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 8885.034,
+      "position": {
+        "x": 7.40914345,
+        "y": 0.18847692,
+        "z": 93.96863
+      },
+      "rotation": {
+        "x": 0.500000358,
+        "y": 0.499999672,
+        "z": -0.499999672,
+        "w": 0.500000358
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 9741.153,
+      "position": {
+        "x": 7.40913773,
+        "y": 0.18847692,
+        "z": 98.41861
+      },
+      "rotation": {
+        "x": 0.500000358,
+        "y": 0.499999672,
+        "z": -0.499999672,
+        "w": 0.500000358
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 10636.8779,
+      "position": {
+        "x": 7.409132,
+        "y": 0.18847692,
+        "z": 102.868591
+      },
+      "rotation": {
+        "x": 0.500000358,
+        "y": 0.499999672,
+        "z": -0.499999672,
+        "w": 0.500000358
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 11073.2646,
+      "position": {
+        "x": 5.261438,
+        "y": 0.191307336,
+        "z": 105.097786
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 6.767225E-08,
+        "z": -6.767225E-08,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 11046.2021,
+      "position": {
+        "x": 0.7880821,
+        "y": 0.191307336,
+        "z": 105.097786
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 6.767225E-08,
+        "z": -6.767225E-08,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 11059.1631,
+      "position": {
+        "x": -3.68527365,
+        "y": 0.191307336,
+        "z": 105.097786
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 6.767225E-08,
+        "z": -6.767225E-08,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 8867.909,
+      "position": {
+        "x": -5.84610033,
+        "y": 0.200177774,
+        "z": 93.9877243
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 9727.14,
+      "position": {
+        "x": -5.84610033,
+        "y": 0.200177774,
+        "z": 98.4526443
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CeilingClosed",
+      "uniqueId": 10626.2422,
+      "position": {
+        "x": -5.84610033,
+        "y": 0.200177774,
+        "z": 102.917564
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Chair1",
+      "uniqueId": 11164.2227,
+      "position": {
+        "x": 0.856835365,
+        "y": 1.72344351,
+        "z": 105.643356
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -5.74577E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Planters_v2",
+      "uniqueId": 4431.703,
+      "position": {
+        "x": 9.903448,
+        "y": 1.01647234,
+        "z": 65.8224258
+      },
+      "rotation": {
+        "x": 3.81385756E-10,
+        "y": -4.543557E-17,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "CorridorDeadend",
+      "uniqueId": 11585.4346,
+      "position": {
+        "x": -1.55331922,
+        "y": 2.99078631,
+        "z": 107.582886
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "PcMonitor",
+      "uniqueId": 11725.1865,
+      "position": {
+        "x": -0.285236418,
+        "y": 6.130019,
+        "z": 108.108871
+      },
+      "rotation": {
+        "x": 2.333521E-09,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 2.333521E-09
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "PcMonitor",
+      "uniqueId": 11725.5049,
+      "position": {
+        "x": 0.6318182,
+        "y": 6.130019,
+        "z": 108.108871
+      },
+      "rotation": {
+        "x": 2.333521E-09,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 2.333521E-09
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "PcMonitor",
+      "uniqueId": 11727.5049,
+      "position": {
+        "x": 1.54887319,
+        "y": 6.130019,
+        "z": 108.108871
+      },
+      "rotation": {
+        "x": 2.333521E-09,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": 2.333521E-09
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "PcMonitor",
+      "uniqueId": 11719.2324,
+      "position": {
+        "x": -0.2431007,
+        "y": 5.651318,
+        "z": 108.107521
+      },
+      "rotation": {
+        "x": 0.402501255,
+        "y": -0.543153167,
+        "z": 0.5990813,
+        "w": -0.429044336
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "PcMonitor",
+      "uniqueId": 11711.9824,
+      "position": {
+        "x": 0.196357459,
+        "y": 5.244091,
+        "z": 108.094604
+      },
+      "rotation": {
+        "x": 0.005862378,
+        "y": 0.7070825,
+        "z": -0.7070825,
+        "w": 0.005862378
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "PcMonitor",
+      "uniqueId": 11716.5313,
+      "position": {
+        "x": 1.12366748,
+        "y": 5.244091,
+        "z": 108.109985
+      },
+      "rotation": {
+        "x": 0.005862378,
+        "y": 0.7070825,
+        "z": -0.7070825,
+        "w": 0.005862378
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "PcMonitor",
+      "uniqueId": 11711.5557,
+      "position": {
+        "x": 1.31216288,
+        "y": 4.79551,
+        "z": 108.105675
+      },
+      "rotation": {
+        "x": 0.384430677,
+        "y": -0.5300964,
+        "z": 0.610837162,
+        "w": -0.445071638
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "FloorTile01",
+      "uniqueId": 11656.15,
+      "position": {
+        "x": 5.46692467,
+        "y": 5.08358765,
+        "z": 107.705246
+      },
+      "rotation": {
+        "x": -1.07841389E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.07841389E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "PcMonitor",
+      "uniqueId": 11709.4463,
+      "position": {
+        "x": 0.8922057,
+        "y": 4.25820732,
+        "z": 108.122696
+      },
+      "rotation": {
+        "x": -0.7071068,
+        "y": 6.049122E-08,
+        "z": 6.049113E-08,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Planters_v2",
+      "uniqueId": 4540.4917,
+      "position": {
+        "x": 14.382863,
+        "y": 1.0164727,
+        "z": 65.8224258
+      },
+      "rotation": {
+        "x": 3.81385756E-10,
+        "y": -4.543557E-17,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Planters_v2",
+      "uniqueId": 4689.41064,
+      "position": {
+        "x": 18.862278,
+        "y": 1.01647317,
+        "z": 65.8224258
+      },
+      "rotation": {
+        "x": 3.81385756E-10,
+        "y": -4.543557E-17,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Planters_v2",
+      "uniqueId": 4878.45947,
+      "position": {
+        "x": 23.3416939,
+        "y": 1.01647353,
+        "z": 65.8224258
+      },
+      "rotation": {
+        "x": 3.81385756E-10,
+        "y": -4.543557E-17,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Pillar",
+      "uniqueId": 4435.19775,
+      "position": {
+        "x": 9.902573,
+        "y": 4.859289,
+        "z": 65.67742
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 4369.892,
+      "position": {
+        "x": 6.155654,
+        "y": 3.79017329,
+        "z": 65.70871
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.47007658E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "<size=150>ＯＳ</size>",
+        "Color": null
+      }
+    },
+    {
+      "name": "Pillar",
+      "uniqueId": 4543.8623,
+      "position": {
+        "x": 14.3779526,
+        "y": 4.85928965,
+        "z": 65.67742
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Pillar",
+      "uniqueId": 4692.585,
+      "position": {
+        "x": 18.8533325,
+        "y": 4.85929,
+        "z": 65.67742
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Pillar",
+      "uniqueId": 4881.365,
+      "position": {
+        "x": 23.3287125,
+        "y": 4.85929,
+        "z": 65.67742
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Planters_v2",
+      "uniqueId": 4363.283,
+      "position": {
+        "x": 5.44591856,
+        "y": 1.016472,
+        "z": 65.8224258
+      },
+      "rotation": {
+        "x": 3.81385756E-10,
+        "y": -4.543557E-17,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Pillar",
+      "uniqueId": 4366.06641,
+      "position": {
+        "x": 5.37864971,
+        "y": 4.85928869,
+        "z": 65.67742
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Planters_v2",
+      "uniqueId": 4345.884,
+      "position": {
+        "x": -3.501243,
+        "y": 1.01647115,
+        "z": 65.8224258
+      },
+      "rotation": {
+        "x": 3.81385756E-10,
+        "y": -4.543557E-17,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Planters_v2",
+      "uniqueId": 4399.374,
+      "position": {
+        "x": -8.108563,
+        "y": 1.01647079,
+        "z": 65.8224258
+      },
+      "rotation": {
+        "x": 3.81385756E-10,
+        "y": -4.543557E-17,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Planters_v2",
+      "uniqueId": 4489.62158,
+      "position": {
+        "x": -12.4898491,
+        "y": 1.01647043,
+        "z": 65.8224258
+      },
+      "rotation": {
+        "x": 3.81385756E-10,
+        "y": -4.543557E-17,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Planters_v2",
+      "uniqueId": 4620.88525,
+      "position": {
+        "x": -16.9487572,
+        "y": 1.01647007,
+        "z": 65.8224258
+      },
+      "rotation": {
+        "x": 3.81385756E-10,
+        "y": -4.543557E-17,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Planters_v2",
+      "uniqueId": 4791.913,
+      "position": {
+        "x": -21.4076653,
+        "y": 1.0164696,
+        "z": 65.8224258
+      },
+      "rotation": {
+        "x": 3.81385756E-10,
+        "y": -4.543557E-17,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Pillar",
+      "uniqueId": 4349.09131,
+      "position": {
+        "x": -3.457573,
+        "y": 4.85928774,
+        "z": 65.67742
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Pillar",
+      "uniqueId": 4403.22168,
+      "position": {
+        "x": -8.129263,
+        "y": 4.85928726,
+        "z": 65.67742
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Pillar",
+      "uniqueId": 4493.42627,
+      "position": {
+        "x": -12.5015869,
+        "y": 4.859287,
+        "z": 65.67742
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Pillar",
+      "uniqueId": 4621.865,
+      "position": {
+        "x": -16.87391,
+        "y": 4.85928631,
+        "z": 65.67742
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Pillar",
+      "uniqueId": 4788.539,
+      "position": {
+        "x": -21.2462349,
+        "y": 4.85928631,
+        "z": 65.67742
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0,
+        "w": -4.371139E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    }
+  ]
+}

@@ -1,0 +1,4310 @@
+{
+  "map": "FlatGrass",
+  "props": [
+    {
+      "name": "Container1",
+      "uniqueId": 248.010468,
+      "position": {
+        "x": 8.858312,
+        "y": -2.455328,
+        "z": 12.7871866
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 464.471954,
+      "position": {
+        "x": 17.1735611,
+        "y": -2.455328,
+        "z": 12.7871857
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 819.2202,
+      "position": {
+        "x": 25.48881,
+        "y": -2.455328,
+        "z": 12.7871857
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1312.25513,
+      "position": {
+        "x": 33.8040581,
+        "y": -2.455328,
+        "z": 12.7871847
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1943.5769,
+      "position": {
+        "x": 42.11931,
+        "y": -2.455328,
+        "z": 12.7871847
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 2713.1853,
+      "position": {
+        "x": 50.43456,
+        "y": -2.455328,
+        "z": 12.7871838
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 2643.16724,
+      "position": {
+        "x": 50.43456,
+        "y": -2.455328,
+        "z": 9.669229
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 2592.59253,
+      "position": {
+        "x": 50.43456,
+        "y": -2.455328,
+        "z": 6.55127335
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 2561.461,
+      "position": {
+        "x": 50.43456,
+        "y": -2.455328,
+        "z": 3.43331814
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 2549.77271,
+      "position": {
+        "x": 50.43456,
+        "y": -2.455328,
+        "z": 0.31536293
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 2557.52783,
+      "position": {
+        "x": 50.43456,
+        "y": -2.455328,
+        "z": -2.80259228
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 2584.72632,
+      "position": {
+        "x": 50.43456,
+        "y": -2.455328,
+        "z": -5.92054749
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 2631.368,
+      "position": {
+        "x": 50.43456,
+        "y": -2.455328,
+        "z": -9.038504
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 2697.453,
+      "position": {
+        "x": 50.43456,
+        "y": -2.455328,
+        "z": -12.1564579
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 2782.981,
+      "position": {
+        "x": 50.43456,
+        "y": -2.455328,
+        "z": -15.2744122
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 2887.95239,
+      "position": {
+        "x": 50.43456,
+        "y": -2.455328,
+        "z": -18.3923664
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1873.83813,
+      "position": {
+        "x": 42.11931,
+        "y": -2.455328,
+        "z": 9.683663
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1823.363,
+      "position": {
+        "x": 42.11931,
+        "y": -2.455328,
+        "z": 6.580142
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1792.15173,
+      "position": {
+        "x": 42.11931,
+        "y": -2.455328,
+        "z": 3.47662067
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1780.204,
+      "position": {
+        "x": 42.11931,
+        "y": -2.455328,
+        "z": 0.373099327
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1787.52,
+      "position": {
+        "x": 42.11931,
+        "y": -2.455328,
+        "z": -2.730422
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1814.09973,
+      "position": {
+        "x": 42.11931,
+        "y": -2.455328,
+        "z": -5.83394337
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1859.94312,
+      "position": {
+        "x": 42.11931,
+        "y": -2.455328,
+        "z": -8.937465
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1925.05017,
+      "position": {
+        "x": 42.11931,
+        "y": -2.455328,
+        "z": -12.0409861
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 2009.4209,
+      "position": {
+        "x": 42.11931,
+        "y": -2.455328,
+        "z": -15.1445074
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 2113.05542,
+      "position": {
+        "x": 42.11931,
+        "y": -2.455328,
+        "z": -18.2480278
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1242.83911,
+      "position": {
+        "x": 33.8040581,
+        "y": -2.455328,
+        "z": 9.70031
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1192.48059,
+      "position": {
+        "x": 33.8040581,
+        "y": -2.455328,
+        "z": 6.613435
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1161.17969,
+      "position": {
+        "x": 33.8040581,
+        "y": -2.455328,
+        "z": 3.52655983
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1148.9364,
+      "position": {
+        "x": 33.8040581,
+        "y": -2.455328,
+        "z": 0.439684868
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1155.75061,
+      "position": {
+        "x": 33.8040581,
+        "y": -2.455328,
+        "z": -2.64719
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1181.62256,
+      "position": {
+        "x": 33.8040581,
+        "y": -2.455328,
+        "z": -5.734065
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1226.552,
+      "position": {
+        "x": 33.8040581,
+        "y": -2.455328,
+        "z": -8.820939
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1290.53906,
+      "position": {
+        "x": 33.8040581,
+        "y": -2.455328,
+        "z": -11.907815
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1373.58374,
+      "position": {
+        "x": 33.8040581,
+        "y": -2.455328,
+        "z": -14.9946909
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1475.686,
+      "position": {
+        "x": 33.8040581,
+        "y": -2.455328,
+        "z": -18.0815659
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1596.846,
+      "position": {
+        "x": 33.8040581,
+        "y": -2.455328,
+        "z": -21.1684418
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 749.1652,
+      "position": {
+        "x": 25.48881,
+        "y": -2.455328,
+        "z": 9.667325
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 698.577332,
+      "position": {
+        "x": 25.48881,
+        "y": -2.455328,
+        "z": 6.54746437
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 667.456543,
+      "position": {
+        "x": 25.48881,
+        "y": -2.455328,
+        "z": 3.42760372
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 655.8028,
+      "position": {
+        "x": 25.48881,
+        "y": -2.455328,
+        "z": 0.307743073
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 663.6161,
+      "position": {
+        "x": 25.48881,
+        "y": -2.455328,
+        "z": -2.81211758
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 690.8963,
+      "position": {
+        "x": 25.4888077,
+        "y": -2.455328,
+        "z": -5.931978
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 737.643738,
+      "position": {
+        "x": 25.4888077,
+        "y": -2.455328,
+        "z": -9.051838
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 803.8582,
+      "position": {
+        "x": 25.4888077,
+        "y": -2.455328,
+        "z": -12.1717
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 889.5398,
+      "position": {
+        "x": 25.4888077,
+        "y": -2.455328,
+        "z": -15.2915611
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 994.6885,
+      "position": {
+        "x": 25.4888077,
+        "y": -2.455328,
+        "z": -18.4114227
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1119.3042,
+      "position": {
+        "x": 25.4888077,
+        "y": -2.455328,
+        "z": -21.5312843
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 394.928375,
+      "position": {
+        "x": 17.1735611,
+        "y": -2.455328,
+        "z": 9.693737
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 344.523651,
+      "position": {
+        "x": 17.1735611,
+        "y": -2.455328,
+        "z": 6.60028839
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 313.257751,
+      "position": {
+        "x": 17.1735611,
+        "y": -2.455328,
+        "z": 3.50683975
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 301.130737,
+      "position": {
+        "x": 17.1735611,
+        "y": -2.455328,
+        "z": 0.4133911
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 308.142548,
+      "position": {
+        "x": 17.1735611,
+        "y": -2.455328,
+        "z": -2.68005753
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 334.293121,
+      "position": {
+        "x": 17.17356,
+        "y": -2.455328,
+        "z": -5.773506
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 379.582642,
+      "position": {
+        "x": 17.17356,
+        "y": -2.455328,
+        "z": -8.866955
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 444.011,
+      "position": {
+        "x": 17.17356,
+        "y": -2.455328,
+        "z": -11.9604034
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 527.578247,
+      "position": {
+        "x": 17.17356,
+        "y": -2.455328,
+        "z": -15.0538521
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 630.2843,
+      "position": {
+        "x": 17.17356,
+        "y": -2.455328,
+        "z": -18.1473
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 752.12915,
+      "position": {
+        "x": 17.17356,
+        "y": -2.455328,
+        "z": -21.24075
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 178.116318,
+      "position": {
+        "x": 8.858312,
+        "y": -2.455328,
+        "z": 9.675639
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 127.585617,
+      "position": {
+        "x": 8.858312,
+        "y": -2.455328,
+        "z": 6.56409168
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 96.41836,
+      "position": {
+        "x": 8.858311,
+        "y": -2.455328,
+        "z": 3.45254421
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 84.61458,
+      "position": {
+        "x": 8.858311,
+        "y": -2.455328,
+        "z": 0.340996742
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 92.17425,
+      "position": {
+        "x": 8.858311,
+        "y": -2.455328,
+        "z": -2.77055073
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 119.097382,
+      "position": {
+        "x": 8.858311,
+        "y": -2.455328,
+        "z": -5.882098
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 165.383972,
+      "position": {
+        "x": 8.858311,
+        "y": -2.455328,
+        "z": -8.993646
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 231.034,
+      "position": {
+        "x": 8.858311,
+        "y": -2.455328,
+        "z": -12.1051931
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 316.0475,
+      "position": {
+        "x": 8.85831,
+        "y": -2.455328,
+        "z": -15.2167406
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 420.424469,
+      "position": {
+        "x": 8.85831,
+        "y": -2.455328,
+        "z": -18.328289
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 544.1648,
+      "position": {
+        "x": 8.85831,
+        "y": -2.455328,
+        "z": -21.4398346
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Planters_v1",
+      "uniqueId": 8.768818,
+      "position": {
+        "x": 1.86090684,
+        "y": 0.9139195,
+        "z": -2.114378
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": -3.09086232E-08,
+        "z": -0.7071068,
+        "w": 3.09086232E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 388.204529,
+      "position": {
+        "x": 8.958814,
+        "y": 2.2894156,
+        "z": 17.3983555
+      },
+      "rotation": {
+        "x": -1.39444518E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.39444518E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 605.026733,
+      "position": {
+        "x": 17.2360821,
+        "y": 2.2894156,
+        "z": 17.3983555
+      },
+      "rotation": {
+        "x": -1.39444518E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.39444518E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 958.8754,
+      "position": {
+        "x": 25.5133553,
+        "y": 2.2894156,
+        "z": 17.3983555
+      },
+      "rotation": {
+        "x": -1.39444518E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.39444518E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1449.75049,
+      "position": {
+        "x": 33.7906265,
+        "y": 2.2894156,
+        "z": 17.3983536
+      },
+      "rotation": {
+        "x": -1.39444518E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.39444518E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 2077.65186,
+      "position": {
+        "x": 42.067894,
+        "y": 2.2894156,
+        "z": 17.3983536
+      },
+      "rotation": {
+        "x": -1.39444518E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.39444518E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 2842.57935,
+      "position": {
+        "x": 50.34516,
+        "y": 2.2894156,
+        "z": 17.3983536
+      },
+      "rotation": {
+        "x": -1.39444518E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.39444518E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 601.12146,
+      "position": {
+        "x": 8.958812,
+        "y": 2.28941178,
+        "z": -22.707262
+      },
+      "rotation": {
+        "x": -1.39444518E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.39444518E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 823.3412,
+      "position": {
+        "x": 17.3919525,
+        "y": 2.28941178,
+        "z": -22.707262
+      },
+      "rotation": {
+        "x": -1.39444518E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.39444518E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1187.79675,
+      "position": {
+        "x": 25.8250961,
+        "y": 2.28941178,
+        "z": -22.707262
+      },
+      "rotation": {
+        "x": -1.39444518E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.39444518E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 1694.48853,
+      "position": {
+        "x": 34.2582436,
+        "y": 2.28941178,
+        "z": -22.7072639
+      },
+      "rotation": {
+        "x": -1.39444518E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.39444518E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 2343.41553,
+      "position": {
+        "x": 42.6913834,
+        "y": 2.28941178,
+        "z": -22.7072639
+      },
+      "rotation": {
+        "x": -1.39444518E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.39444518E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 3134.57813,
+      "position": {
+        "x": 51.1245232,
+        "y": 2.28941178,
+        "z": -22.7072639
+      },
+      "rotation": {
+        "x": -1.39444518E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -1.39444518E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 2235.95337,
+      "position": {
+        "x": 42.11931,
+        "y": -2.455328,
+        "z": -21.3515472
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 3012.3667,
+      "position": {
+        "x": 50.4345551,
+        "y": -2.455328,
+        "z": -21.51032
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.78123071E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 352.319244,
+      "position": {
+        "x": 1.96073437,
+        "y": 2.33127952,
+        "z": -18.5213356
+      },
+      "rotation": {
+        "x": 0.5000001,
+        "y": 0.499999881,
+        "z": -0.499999881,
+        "w": 0.5000001
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 114.791145,
+      "position": {
+        "x": 1.96073055,
+        "y": 2.33127952,
+        "z": -10.2718945
+      },
+      "rotation": {
+        "x": 0.5000001,
+        "y": 0.499999881,
+        "z": -0.499999881,
+        "w": 0.5000001
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 3.469368,
+      "position": {
+        "x": 1.70618463,
+        "y": 0.4862656,
+        "z": -0.5673163
+      },
+      "rotation": {
+        "x": -6.18172464E-08,
+        "y": -0.7071068,
+        "z": 6.18172464E-08,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 48.05468,
+      "position": {
+        "x": 1.96072292,
+        "y": 2.33127952,
+        "z": 6.226988
+      },
+      "rotation": {
+        "x": 0.5000001,
+        "y": 0.499999881,
+        "z": -0.499999881,
+        "w": 0.5000001
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 218.846283,
+      "position": {
+        "x": 1.96071911,
+        "y": 2.33127952,
+        "z": 14.476429
+      },
+      "rotation": {
+        "x": 0.5000001,
+        "y": 0.499999881,
+        "z": -0.499999881,
+        "w": 0.5000001
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 30.4954872,
+      "position": {
+        "x": 1.70618868,
+        "y": 0.473212481,
+        "z": -5.23072433
+      },
+      "rotation": {
+        "x": -6.181725E-08,
+        "y": -0.7071068,
+        "z": 6.181725E-08,
+        "w": 0.707106769
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 21.2494717,
+      "position": {
+        "x": -0.660150647,
+        "y": 3.91901064,
+        "z": 2.33560038
+      },
+      "rotation": {
+        "x": 0.49999997,
+        "y": 0.49999997,
+        "z": -0.50000006,
+        "w": -0.50000006
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 54.46697,
+      "position": {
+        "x": -0.6601522,
+        "y": 3.91901064,
+        "z": -6.218724
+      },
+      "rotation": {
+        "x": 0.49999997,
+        "y": 0.49999997,
+        "z": -0.50000006,
+        "w": -0.50000006
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 38.1146469,
+      "position": {
+        "x": -1.45983493,
+        "y": 3.795246,
+        "z": -4.6453886
+      },
+      "rotation": {
+        "x": -8.07490252E-08,
+        "y": -8.07490252E-08,
+        "z": -0.7071068,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Floor",
+      "uniqueId": 20.1867065,
+      "position": {
+        "x": -1.45983338,
+        "y": 3.795246,
+        "z": 1.91094255
+      },
+      "rotation": {
+        "x": -8.07490252E-08,
+        "y": -8.07490252E-08,
+        "z": -0.7071068,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Pumpkin",
+      "uniqueId": 12.6188869,
+      "position": {
+        "x": -1.01925015,
+        "y": 1.32961917,
+        "z": -3.13243175
+      },
+      "rotation": {
+        "x": 3.805122E-09,
+        "y": 0.821820557,
+        "z": -2.58650843E-08,
+        "w": -0.569746435
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Mouse",
+      "uniqueId": 13.5111485,
+      "position": {
+        "x": -0.468777061,
+        "y": 1.740412,
+        "z": -3.20349216
+      },
+      "rotation": {
+        "x": 0.147997335,
+        "y": 0.806026638,
+        "z": -0.198383957,
+        "w": 0.537644565
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Horloge",
+      "uniqueId": 11.0988007,
+      "position": {
+        "x": -1.41336226,
+        "y": 1.72542846,
+        "z": -2.47469282
+      },
+      "rotation": {
+        "x": 0.270598143,
+        "y": 0.65328145,
+        "z": -0.270598143,
+        "w": -0.65328145
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box1",
+      "uniqueId": 13.542058,
+      "position": {
+        "x": -0.802604258,
+        "y": 1.4493109,
+        "z": -3.285937
+      },
+      "rotation": {
+        "x": -0.07418251,
+        "y": 0.9382063,
+        "z": 0.0782665461,
+        "w": 0.3288468
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box1",
+      "uniqueId": 14.997797,
+      "position": {
+        "x": -0.7993184,
+        "y": 1.66140032,
+        "z": -3.405677
+      },
+      "rotation": {
+        "x": -0.191279441,
+        "y": 0.8621709,
+        "z": 0.3560053,
+        "w": 0.305505723
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 3465.60156,
+      "position": {
+        "x": 57.3762,
+        "y": 2.203437,
+        "z": 12.9891376
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 3318.096,
+      "position": {
+        "x": 57.3762,
+        "y": 2.203437,
+        "z": 4.60565472
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Pumpkin",
+      "uniqueId": 1323.94006,
+      "position": {
+        "x": 31.3463211,
+        "y": 1.39832377,
+        "z": -18.4226189
+      },
+      "rotation": {
+        "x": 3.72528941E-09,
+        "y": 1.0,
+        "z": 2.98023153E-08,
+        "w": -4.09745944E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 3444.78125,
+      "position": {
+        "x": 57.3762,
+        "y": 2.203437,
+        "z": -12.16131
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 3718.97241,
+      "position": {
+        "x": 57.3762,
+        "y": 2.203437,
+        "z": -20.5447941
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Cone",
+      "uniqueId": 1333.77173,
+      "position": {
+        "x": 31.3644047,
+        "y": 1.60766649,
+        "z": -18.6403141
+      },
+      "rotation": {
+        "x": -0.707106769,
+        "y": 8.896052E-08,
+        "z": 8.891111E-08,
+        "w": 0.7071069
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Cone",
+      "uniqueId": 1320.5105,
+      "position": {
+        "x": 31.2218342,
+        "y": 1.63829148,
+        "z": -18.5208969
+      },
+      "rotation": {
+        "x": -0.270598024,
+        "y": 0.6532815,
+        "z": -0.6532815,
+        "w": -0.270598024
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Cone",
+      "uniqueId": 1341.31311,
+      "position": {
+        "x": 31.5460186,
+        "y": 1.65368545,
+        "z": -18.531786
+      },
+      "rotation": {
+        "x": -0.643497646,
+        "y": -0.293105662,
+        "z": -0.293106079,
+        "w": 0.6434972
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box1",
+      "uniqueId": 1313.47949,
+      "position": {
+        "x": 31.32139,
+        "y": 1.5018779,
+        "z": -18.1712513
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Pills2",
+      "uniqueId": 1308.68542,
+      "position": {
+        "x": 31.3084221,
+        "y": 1.71895051,
+        "z": -18.0419884
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": -2.98023135E-08,
+        "z": -2.98023135E-08,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 1332.292,
+      "position": {
+        "x": 31.37912,
+        "y": 0.1626082,
+        "z": -18.644474
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.999982059,
+        "z": 0.0,
+        "w": 0.00599606661
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 3.0,
+        "Mode": "Player",
+        "Object name": ""
+      },
+      "runtimeData": {
+        "connectedIds": [
+          1344.51392
+        ]
+      }
+    },
+    {
+      "name": "Spawner",
+      "uniqueId": 1344.51392,
+      "position": {
+        "x": 31.460247,
+        "y": 1.57186341,
+        "z": -18.76955
+      },
+      "rotation": {
+        "x": 0.491803,
+        "y": 0.5080648,
+        "z": -0.5080648,
+        "w": 0.491803
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Prop name": "mine",
+        "Kinematic": false,
+        "Distance": 1.0,
+        "Delete after": 3.0
+      },
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "Container2",
+      "uniqueId": 456.274719,
+      "position": {
+        "x": 14.9846439,
+        "y": -1.86457562,
+        "z": -15.1082268
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.923879564,
+        "z": 0.0,
+        "w": -0.382683277
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container2",
+      "uniqueId": 452.3064,
+      "position": {
+        "x": 15.10494,
+        "y": -1.8892386,
+        "z": -14.8518667
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.382683545,
+        "z": 0.0,
+        "w": -0.923879564
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container2",
+      "uniqueId": 447.7033,
+      "position": {
+        "x": 15.22139,
+        "y": -1.89074957,
+        "z": -14.575242
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.999850631,
+        "z": 0.0,
+        "w": 0.0172852129
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container2",
+      "uniqueId": 444.912476,
+      "position": {
+        "x": 14.7882023,
+        "y": -1.90382922,
+        "z": -14.9196835
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707106769,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container2",
+      "uniqueId": 678.111267,
+      "position": {
+        "x": 25.973465,
+        "y": -1.66511893,
+        "z": 0.847182155
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container2",
+      "uniqueId": 662.445068,
+      "position": {
+        "x": 25.6711388,
+        "y": -1.67819762,
+        "z": 0.788246334
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.3826835,
+        "z": 0.0,
+        "w": -0.9238795
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container2",
+      "uniqueId": 664.8223,
+      "position": {
+        "x": 25.71843,
+        "y": -1.69128025,
+        "z": 0.724060833
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -7.582789E-09,
+        "z": 0.0,
+        "w": 1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container2",
+      "uniqueId": 683.4071,
+      "position": {
+        "x": 26.07906,
+        "y": -1.67340827,
+        "z": 0.6996192
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.3826835,
+        "z": 0.0,
+        "w": 0.9238795
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container1",
+      "uniqueId": 3311.44019,
+      "position": {
+        "x": 57.3762,
+        "y": 2.203437,
+        "z": -3.81528473
+      },
+      "rotation": {
+        "x": -0.5,
+        "y": 0.5,
+        "z": -0.5,
+        "w": -0.5
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container2",
+      "uniqueId": 2242.27686,
+      "position": {
+        "x": 46.1224327,
+        "y": -1.89371657,
+        "z": -10.5551834
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.923879564,
+        "z": 0.0,
+        "w": 0.382683456
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container2",
+      "uniqueId": 2243.45166,
+      "position": {
+        "x": 46.18085,
+        "y": -1.90682316,
+        "z": -10.351078
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.980234E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container2",
+      "uniqueId": 2206.73071,
+      "position": {
+        "x": 45.789032,
+        "y": -1.89318216,
+        "z": -10.3204117
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9194352,
+        "z": 0.0,
+        "w": -0.393241525
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Container2",
+      "uniqueId": 2219.22559,
+      "position": {
+        "x": 45.9646,
+        "y": -1.90730536,
+        "z": -10.1411829
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071066,
+        "z": 0.0,
+        "w": -0.707107
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadBlock",
+      "uniqueId": 1348.05627,
+      "position": {
+        "x": 36.55145,
+        "y": 1.7592442,
+        "z": 2.99214172
+      },
+      "rotation": {
+        "x": 0.3601147,
+        "y": 0.6085371,
+        "z": -0.608537257,
+        "w": 0.360114664
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "RoadBlock",
+      "uniqueId": 1530.30481,
+      "position": {
+        "x": 38.93876,
+        "y": 1.73424566,
+        "z": 3.32720137
+      },
+      "rotation": {
+        "x": 0.2705979,
+        "y": -0.653281569,
+        "z": 0.6532814,
+        "w": 0.270598173
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Gaspump",
+      "uniqueId": 1567.78064,
+      "position": {
+        "x": 39.1372681,
+        "y": 1.65958309,
+        "z": 5.770669
+      },
+      "rotation": {
+        "x": -0.6305668,
+        "y": 0.6305662,
+        "z": -0.319978118,
+        "w": 0.31997788
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Gaspump",
+      "uniqueId": 1341.90857,
+      "position": {
+        "x": 36.1460876,
+        "y": 1.65416121,
+        "z": 5.71250772
+      },
+      "rotation": {
+        "x": -0.328727782,
+        "y": 0.328727752,
+        "z": -0.6260499,
+        "w": 0.62604934
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Gaspump",
+      "uniqueId": 1461.67749,
+      "position": {
+        "x": 37.6922264,
+        "y": 1.64107728,
+        "z": 6.187113
+      },
+      "rotation": {
+        "x": 0.4999994,
+        "y": -0.4999994,
+        "z": 0.500000656,
+        "w": -0.500000656
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Gaspump",
+      "uniqueId": 1540.23315,
+      "position": {
+        "x": 38.7200546,
+        "y": 1.64650154,
+        "z": 6.187047
+      },
+      "rotation": {
+        "x": -0.6305668,
+        "y": 0.6305662,
+        "z": -0.319978118,
+        "w": 0.31997788
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Gaspump",
+      "uniqueId": 1392.06885,
+      "position": {
+        "x": 36.7647,
+        "y": 1.654161,
+        "z": 6.13915968
+      },
+      "rotation": {
+        "x": -0.328727782,
+        "y": 0.328727752,
+        "z": -0.6260499,
+        "w": 0.62604934
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Gaspump",
+      "uniqueId": 1599.47668,
+      "position": {
+        "x": 39.2387238,
+        "y": 1.63385022,
+        "z": 7.558422
+      },
+      "rotation": {
+        "x": 0.5000022,
+        "y": -0.5000022,
+        "z": 0.499997854,
+        "w": -0.499997854
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Gaspump",
+      "uniqueId": 1540.126,
+      "position": {
+        "x": 38.4750137,
+        "y": 1.63385022,
+        "z": 7.558429
+      },
+      "rotation": {
+        "x": 0.5000022,
+        "y": -0.5000022,
+        "z": 0.499997854,
+        "w": -0.499997854
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Gaspump",
+      "uniqueId": 1481.94189,
+      "position": {
+        "x": 37.7113037,
+        "y": 1.63385022,
+        "z": 7.55843544
+      },
+      "rotation": {
+        "x": 0.5000022,
+        "y": -0.5000022,
+        "z": 0.499997854,
+        "w": -0.499997854
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Gaspump",
+      "uniqueId": 1424.92407,
+      "position": {
+        "x": 36.9475937,
+        "y": 1.63385022,
+        "z": 7.558442
+      },
+      "rotation": {
+        "x": 0.5000022,
+        "y": -0.5000022,
+        "z": 0.499997854,
+        "w": -0.499997854
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Gaspump",
+      "uniqueId": 1369.073,
+      "position": {
+        "x": 36.1838837,
+        "y": 1.63385022,
+        "z": 7.558449
+      },
+      "rotation": {
+        "x": 0.5000022,
+        "y": -0.5000022,
+        "z": 0.499997854,
+        "w": -0.499997854
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Gaspump",
+      "uniqueId": 1635.6355,
+      "position": {
+        "x": 39.2387428,
+        "y": 1.63385046,
+        "z": 9.658525
+      },
+      "rotation": {
+        "x": 0.5000022,
+        "y": -0.5000022,
+        "z": 0.499997854,
+        "w": -0.499997854
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Gaspump",
+      "uniqueId": 1575.31628,
+      "position": {
+        "x": 38.4624443,
+        "y": 1.63385046,
+        "z": 9.658532
+      },
+      "rotation": {
+        "x": 0.5000022,
+        "y": -0.5000022,
+        "z": 0.499997854,
+        "w": -0.499997854
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Gaspump",
+      "uniqueId": 1516.20239,
+      "position": {
+        "x": 37.6861458,
+        "y": 1.63385046,
+        "z": 9.658539
+      },
+      "rotation": {
+        "x": 0.5000022,
+        "y": -0.5000022,
+        "z": 0.499997854,
+        "w": -0.499997854
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Gaspump",
+      "uniqueId": 1458.2937,
+      "position": {
+        "x": 36.9098473,
+        "y": 1.63385046,
+        "z": 9.658546
+      },
+      "rotation": {
+        "x": 0.5000022,
+        "y": -0.5000022,
+        "z": 0.499997854,
+        "w": -0.499997854
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Gaspump",
+      "uniqueId": 1401.59033,
+      "position": {
+        "x": 36.13355,
+        "y": 1.63385046,
+        "z": 9.658553
+      },
+      "rotation": {
+        "x": 0.5000022,
+        "y": -0.5000022,
+        "z": 0.499997854,
+        "w": -0.499997854
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Fireext",
+      "uniqueId": 1524.08313,
+      "position": {
+        "x": 37.6263275,
+        "y": 1.53954387,
+        "z": 10.2942924
+      },
+      "rotation": {
+        "x": -0.7071068,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Fireext",
+      "uniqueId": 1496.23633,
+      "position": {
+        "x": 37.10836,
+        "y": 1.50187564,
+        "z": 10.8143568
+      },
+      "rotation": {
+        "x": -0.6489662,
+        "y": -0.280789733,
+        "z": -0.280789733,
+        "w": 0.6489662
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Fireext",
+      "uniqueId": 1514.0625,
+      "position": {
+        "x": 37.14582,
+        "y": 1.48878443,
+        "z": 11.4906092
+      },
+      "rotation": {
+        "x": -0.7071068,
+        "y": -1.54791628E-08,
+        "z": -1.54791628E-08,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Fridge1",
+      "uniqueId": 1438.88916,
+      "position": {
+        "x": 37.621582,
+        "y": -0.0417774357,
+        "z": 4.848089
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -1.54195572E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "BoiteBijou",
+      "uniqueId": 1440.7124,
+      "position": {
+        "x": 37.5792732,
+        "y": 1.943111,
+        "z": 4.97342539
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.923879743,
+        "z": 0.0,
+        "w": 0.3826831
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box1",
+      "uniqueId": 1447.85229,
+      "position": {
+        "x": 37.6884842,
+        "y": 2.29215527,
+        "z": 4.709177
+      },
+      "rotation": {
+        "x": 0.7071068,
+        "y": 9.99875649E-09,
+        "z": -9.99875649E-09,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Spawner",
+      "uniqueId": 1443.83362,
+      "position": {
+        "x": 37.7539635,
+        "y": 1.45773149,
+        "z": 4.04312468
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -4.174774E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Prop name": "mine",
+        "Kinematic": false,
+        "Distance": 1.0,
+        "Delete after": 3.0
+      },
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 1419.97717,
+      "position": {
+        "x": 37.5913734,
+        "y": 0.206887335,
+        "z": 2.61208677
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9998049,
+        "z": 0.0,
+        "w": 0.01975403
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 3.0,
+        "Mode": "Player",
+        "Object name": ""
+      },
+      "runtimeData": {
+        "connectedIds": [
+          1443.83362
+        ]
+      }
+    },
+    {
+      "name": "HelpDesk",
+      "uniqueId": 204.8719,
+      "position": {
+        "x": 11.942399,
+        "y": 0.736746252,
+        "z": 7.85545731
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -9.994161E-08,
+        "z": 0.0,
+        "w": -1.0
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "HelpDesk",
+      "uniqueId": 251.983139,
+      "position": {
+        "x": 11.7090549,
+        "y": 0.6605804,
+        "z": 10.6978874
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Fridge1",
+      "uniqueId": 228.971436,
+      "position": {
+        "x": 12.1260433,
+        "y": -0.165090472,
+        "z": 9.050042
+      },
+      "rotation": {
+        "x": -7.39098141E-07,
+        "y": -0.8350015,
+        "z": -1.5798372E-06,
+        "w": -0.550247669
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "BoiteBijou",
+      "uniqueId": 230.407318,
+      "position": {
+        "x": 12.0338345,
+        "y": 1.84652543,
+        "z": 9.065566
+      },
+      "rotation": {
+        "x": -8.45528064E-07,
+        "y": -0.825794458,
+        "z": -1.48781817E-06,
+        "w": -0.5639712
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box1",
+      "uniqueId": 232.077347,
+      "position": {
+        "x": 12.14077,
+        "y": 1.98119581,
+        "z": 8.986318
+      },
+      "rotation": {
+        "x": -2.14345141E-06,
+        "y": -0.795246661,
+        "z": -1.353062E-06,
+        "w": -0.6062861
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Timer",
+      "uniqueId": 2447.65063,
+      "position": {
+        "x": 48.2280731,
+        "y": 1.09744668,
+        "z": -10.977211
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.91750443,
+        "z": 0.0,
+        "w": -0.397725731
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Time": 0.5
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2442.7793
+        ]
+      }
+    },
+    {
+      "name": "Spawner",
+      "uniqueId": 461.421326,
+      "position": {
+        "x": 15.4423981,
+        "y": 1.27604973,
+        "z": -14.8770084
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.9254102,
+        "z": 0.0,
+        "w": 0.378967017
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Prop name": "box3",
+        "Kinematic": false,
+        "Distance": 3.0,
+        "Delete after": 30.0
+      },
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "Spawner",
+      "uniqueId": 704.9719,
+      "position": {
+        "x": 26.4908981,
+        "y": 1.72549009,
+        "z": 0.476356447
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.7042585,
+        "z": 0.0,
+        "w": -0.7099437
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Prop name": "box3",
+        "Kinematic": false,
+        "Distance": 3.0,
+        "Delete after": 30.0
+      },
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "Button",
+      "uniqueId": 1443.79639,
+      "position": {
+        "x": 37.8317337,
+        "y": 1.90711451,
+        "z": 2.986491
+      },
+      "rotation": {
+        "x": -2.36048745E-08,
+        "y": 0.7071068,
+        "z": -0.7071068,
+        "w": -2.36048745E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": true
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2389.73,
+          2392.99585,
+          2383.688,
+          2426.575
+        ],
+        "Signal": false
+      }
+    },
+    {
+      "name": "Timer",
+      "uniqueId": 2485.23218,
+      "position": {
+        "x": 48.71793,
+        "y": 1.1719805,
+        "z": -10.5081806
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9998512,
+        "z": 0.0,
+        "w": -0.0172515847
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Time": 0.5
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2442.7793,
+          2447.65063
+        ]
+      }
+    },
+    {
+      "name": "Timer",
+      "uniqueId": 2505.43872,
+      "position": {
+        "x": 49.003,
+        "y": 1.16278565,
+        "z": -10.138669
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9997873,
+        "z": 0.0,
+        "w": -0.0206244737
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Time": 0.5
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2485.23218,
+          2442.7793
+        ]
+      }
+    },
+    {
+      "name": "Timer",
+      "uniqueId": 2389.73,
+      "position": {
+        "x": 47.8966637,
+        "y": 1.20491123,
+        "z": -9.705042
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.973173857,
+        "z": 0.0,
+        "w": 0.230071113
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Time": 0.5
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2505.43872,
+          2442.7793
+        ]
+      }
+    },
+    {
+      "name": "LogicGate",
+      "uniqueId": 2442.7793,
+      "position": {
+        "x": 48.3438339,
+        "y": 1.22586226,
+        "z": -10.205409
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.929793835,
+        "z": 0.0,
+        "w": 0.368080854
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Mode": "OR"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2248.12158,
+          461.421326,
+          704.9719
+        ]
+      }
+    },
+    {
+      "name": "LocalRotator",
+      "uniqueId": 2426.575,
+      "position": {
+        "x": 47.94151,
+        "y": 1.07168865,
+        "z": -11.2711182
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.912468731,
+        "z": 0.0,
+        "w": -0.409146518
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Speed": 10.0,
+        "Degree": 360.0,
+        "Direction": "Y"
+      },
+      "runtimeData": {
+        "connectedIds": [],
+        "PropUniqueId": 704.9719,
+        "RotateProcess": false,
+        "TempDegree": 0.0
+      }
+    },
+    {
+      "name": "LocalRotator",
+      "uniqueId": 2383.688,
+      "position": {
+        "x": 47.63305,
+        "y": 1.05269837,
+        "z": -10.6617212
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.906792164,
+        "z": 0.0,
+        "w": -0.421578
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Speed": 10.0,
+        "Degree": 360.0,
+        "Direction": "Y"
+      },
+      "runtimeData": {
+        "connectedIds": [],
+        "PropUniqueId": 461.421326,
+        "RotateProcess": false,
+        "TempDegree": 0.0
+      }
+    },
+    {
+      "name": "LocalRotator",
+      "uniqueId": 2392.99585,
+      "position": {
+        "x": 47.7572021,
+        "y": 1.11871338,
+        "z": -10.5353785
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9107778,
+        "z": 0.0,
+        "w": -0.412896872
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Speed": 10.0,
+        "Degree": 360.0,
+        "Direction": "Y"
+      },
+      "runtimeData": {
+        "connectedIds": [],
+        "PropUniqueId": 2248.12158,
+        "RotateProcess": false,
+        "TempDegree": 0.0
+      }
+    },
+    {
+      "name": "Spawner",
+      "uniqueId": 2248.12158,
+      "position": {
+        "x": 46.211216,
+        "y": 1.28181851,
+        "z": -10.5357447
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": -0.9269481,
+        "z": 0.0,
+        "w": 0.375189662
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Prop name": "box3",
+        "Kinematic": false,
+        "Distance": 3.0,
+        "Delete after": 30.0
+      },
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "Box_v1",
+      "uniqueId": 2880.78345,
+      "position": {
+        "x": 53.5891,
+        "y": 0.842321336,
+        "z": 2.87788343
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box_v1",
+      "uniqueId": 2887.15015,
+      "position": {
+        "x": 53.5891,
+        "y": 0.842321336,
+        "z": 3.82738972
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box_v1",
+      "uniqueId": 2895.32,
+      "position": {
+        "x": 53.5891,
+        "y": 0.842321336,
+        "z": 4.77689648
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box_v1",
+      "uniqueId": 2905.293,
+      "position": {
+        "x": 53.5891,
+        "y": 0.842321336,
+        "z": 5.72640228
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box_v1",
+      "uniqueId": 2917.069,
+      "position": {
+        "x": 53.5891,
+        "y": 0.842321336,
+        "z": 6.675909
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box_v1",
+      "uniqueId": 2930.64819,
+      "position": {
+        "x": 53.5891,
+        "y": 0.842321336,
+        "z": 7.62541533
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box_v1",
+      "uniqueId": 2946.03052,
+      "position": {
+        "x": 53.5891,
+        "y": 0.842321336,
+        "z": 8.574922
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box_v1",
+      "uniqueId": 2963.216,
+      "position": {
+        "x": 53.5891,
+        "y": 0.842321336,
+        "z": 9.524428
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 2962.09546,
+      "position": {
+        "x": 54.1716843,
+        "y": 3.74095368,
+        "z": -3.67826843
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.707106769,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "<size=70><color=#ff0900>STAGE BEING / ЭТАП СУЩЕСТВО</color></size>",
+        "Color": null
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 2928.0437,
+      "position": {
+        "x": 54.0628433,
+        "y": 1.44670355,
+        "z": 1.77753532
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071067
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "<size=60><color=#2fc300>8 leaves / 8 листочков→</color></size>",
+        "Color": null
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 3007.9624,
+      "position": {
+        "x": 54.04708,
+        "y": 1.48082554,
+        "z": -9.202314
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "<size=60><color=#ff0900>OR 8 MEAT/ИЛИ ←8 МЯСО</color></size>",
+        "Color": null
+      }
+    },
+    {
+      "name": "Button",
+      "uniqueId": 1324.66638,
+      "position": {
+        "x": 31.4995937,
+        "y": 1.01689172,
+        "z": -18.2046127
+      },
+      "rotation": {
+        "x": 0.000509329431,
+        "y": -0.923877835,
+        "z": -0.382685453,
+        "w": -0.00122975023
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": true
+      },
+      "runtimeData": {
+        "connectedIds": [
+          213.691742,
+          1880.62622,
+          659.505249
+        ],
+        "Signal": false
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 3.81796265,
+      "position": {
+        "x": -0.41253382,
+        "y": 1.22791314,
+        "z": 1.46287656
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 1.56107127E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "<size=67><color=#ff0900>MEAT/МЯСО</color></size>",
+        "Color": null
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 7.41924238,
+      "position": {
+        "x": 1.85233784,
+        "y": 1.26540554,
+        "z": 1.54493868
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": -2.77468128E-08
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "<size=67><color=#2fc300>LEAVES/ЛИСТЬЯ</color></size>",
+        "Color": null
+      }
+    },
+    {
+      "name": "MedicBox2",
+      "uniqueId": 3.00161481,
+      "position": {
+        "x": -0.43939364,
+        "y": 0.987745643,
+        "z": 1.35384881
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9235062,
+        "z": 0.0,
+        "w": 0.3835835
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box3",
+      "uniqueId": 6.91749668,
+      "position": {
+        "x": 1.994894,
+        "y": 1.16140366,
+        "z": 1.26056981
+      },
+      "rotation": {
+        "x": 0.923879564,
+        "y": -1.76524555E-08,
+        "z": -9.650583E-08,
+        "w": 0.3826835
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Spawner",
+      "uniqueId": 1880.62622,
+      "position": {
+        "x": 42.54678,
+        "y": 0.742104,
+        "z": -8.357455
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.6070025,
+        "z": 0.0,
+        "w": -0.7946999
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Prop name": "medicbox2",
+        "Kinematic": false,
+        "Distance": 3.0,
+        "Delete after": 30.0
+      },
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "Spawner",
+      "uniqueId": 659.505249,
+      "position": {
+        "x": 25.2686577,
+        "y": 1.20072818,
+        "z": 4.422486
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0220021084,
+        "z": 0.0,
+        "w": -0.999757946
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Prop name": "medicbox2",
+        "Kinematic": false,
+        "Distance": 3.0,
+        "Delete after": 30.0
+      },
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "Spawner",
+      "uniqueId": 213.691742,
+      "position": {
+        "x": 11.7818708,
+        "y": 1.10624719,
+        "z": 8.582276
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": 0.0,
+        "w": 3.6870702E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Prop name": "medicbox2",
+        "Kinematic": false,
+        "Distance": 3.0,
+        "Delete after": 30.0
+      },
+      "runtimeData": {
+        "connectedIds": []
+      }
+    },
+    {
+      "name": "Box_v1",
+      "uniqueId": 2945.99658,
+      "position": {
+        "x": 53.66794,
+        "y": 0.7079545,
+        "z": -8.077604
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.707106769
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box_v1",
+      "uniqueId": 2961.43066,
+      "position": {
+        "x": 53.66794,
+        "y": 0.7079545,
+        "z": -8.982312
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.707106769
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box_v1",
+      "uniqueId": 2978.502,
+      "position": {
+        "x": 53.66794,
+        "y": 0.7079545,
+        "z": -9.88702
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.707106769
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box_v1",
+      "uniqueId": 2997.21021,
+      "position": {
+        "x": 53.66794,
+        "y": 0.7079545,
+        "z": -10.791728
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.707106769
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box_v1",
+      "uniqueId": 3017.55542,
+      "position": {
+        "x": 53.66794,
+        "y": 0.7079545,
+        "z": -11.6964359
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.707106769
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box_v1",
+      "uniqueId": 3039.5376,
+      "position": {
+        "x": 53.66794,
+        "y": 0.7079545,
+        "z": -12.6011438
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.707106769
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box_v1",
+      "uniqueId": 3063.15674,
+      "position": {
+        "x": 53.66794,
+        "y": 0.7079545,
+        "z": -13.5058517
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.707106769
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Box_v1",
+      "uniqueId": 3088.413,
+      "position": {
+        "x": 53.66794,
+        "y": 0.7079545,
+        "z": -14.41056
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.707106769
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": null
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 2882.49365,
+      "position": {
+        "x": 53.6125755,
+        "y": 0.8825251,
+        "z": 2.72147536
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 0.8,
+        "Mode": "Prop",
+        "Object name": "Box3"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2969.41235
+        ]
+      }
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 2896.74219,
+      "position": {
+        "x": 53.67587,
+        "y": 0.882525444,
+        "z": 3.85546136
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 0.8,
+        "Mode": "Prop",
+        "Object name": "Box3"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2969.41235
+        ]
+      }
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 2902.722,
+      "position": {
+        "x": 53.6584244,
+        "y": 0.882525265,
+        "z": 4.76619768
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 0.8,
+        "Mode": "Prop",
+        "Object name": "Box3"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2969.41235
+        ]
+      }
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 2918.86768,
+      "position": {
+        "x": 53.71397,
+        "y": 0.8825257,
+        "z": 5.73569775
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 0.8,
+        "Mode": "Prop",
+        "Object name": "Box3"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2969.41235
+        ]
+      }
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 2924.26123,
+      "position": {
+        "x": 53.66245,
+        "y": 0.882525265,
+        "z": 6.61997128
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 0.8,
+        "Mode": "Prop",
+        "Object name": "Box3"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2969.41235
+        ]
+      }
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 2939.02124,
+      "position": {
+        "x": 53.6716232,
+        "y": 0.8825251,
+        "z": 7.58943033
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 0.8,
+        "Mode": "Prop",
+        "Object name": "Box3"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2969.41235
+        ]
+      }
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 2958.74146,
+      "position": {
+        "x": 53.72183,
+        "y": 0.8825256,
+        "z": 8.481027
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 0.8,
+        "Mode": "Prop",
+        "Object name": "Box3"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2969.41235
+        ]
+      }
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 2982.49878,
+      "position": {
+        "x": 53.77476,
+        "y": 0.882524848,
+        "z": 9.486575
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 0.8,
+        "Mode": "Prop",
+        "Object name": "Box3"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2969.41235
+        ]
+      }
+    },
+    {
+      "name": "LogicGate",
+      "uniqueId": 2969.41235,
+      "position": {
+        "x": 54.45913,
+        "y": 0.9641055,
+        "z": 1.638926
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9919671,
+        "z": 0.0,
+        "w": 0.126496449
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Mode": "AND"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2966.02661
+        ]
+      }
+    },
+    {
+      "name": "Mover",
+      "uniqueId": 2974.57959,
+      "position": {
+        "x": 54.50764,
+        "y": 1.0999701,
+        "z": 1.512142
+      },
+      "rotation": {
+        "x": 1.29329947E-09,
+        "y": 0.9999311,
+        "z": 6.44144338E-09,
+        "w": 0.011740827
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Speed": 10.0,
+        "Position A": 2.2,
+        "Position B": 2.2,
+        "Direction": "Y"
+      },
+      "runtimeData": {
+        "connectedIds": [],
+        "PropUniqueId": 3311.44019,
+        "PointAB": false,
+        "MoveProcess": false
+      }
+    },
+    {
+      "name": "Mover",
+      "uniqueId": 2966.02661,
+      "position": {
+        "x": 54.42695,
+        "y": 1.22488046,
+        "z": 1.494566
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9999487,
+        "z": 0.0,
+        "w": -0.0101314159
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Speed": 10.0,
+        "Position A": -3.0,
+        "Position B": -3.0,
+        "Direction": "Y"
+      },
+      "runtimeData": {
+        "connectedIds": [],
+        "PropUniqueId": 3311.44019,
+        "PointAB": false,
+        "MoveProcess": false
+      }
+    },
+    {
+      "name": "Timer",
+      "uniqueId": 2992.91846,
+      "position": {
+        "x": 54.6635323,
+        "y": 1.3639816,
+        "z": 1.71935487
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9999235,
+        "z": 0.0,
+        "w": 0.0123679405
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Time": 5.0
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2974.57959,
+          2969.41235,
+          3054.78076
+        ]
+      }
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 2951.82861,
+      "position": {
+        "x": 53.72835,
+        "y": 0.6056301,
+        "z": -8.045244
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.996859,
+        "z": 0.0,
+        "w": 0.0791969448
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 0.8,
+        "Mode": "Prop",
+        "Object name": "MedicBox2"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          3054.78076
+        ]
+      }
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 2985.35913,
+      "position": {
+        "x": 53.7392426,
+        "y": 0.7481582,
+        "z": -9.843424
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.707106769
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 0.8,
+        "Mode": "Prop",
+        "Object name": "MedicBox2"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          3054.78076
+        ]
+      }
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 2966.83423,
+      "position": {
+        "x": 53.7189674,
+        "y": 0.748158038,
+        "z": -8.974793
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.707106769
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 0.8,
+        "Mode": "Prop",
+        "Object name": "MedicBox2"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          3054.78076
+        ]
+      }
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 3007.132,
+      "position": {
+        "x": 53.75988,
+        "y": 0.7481584,
+        "z": -10.7910872
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.707106769
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 0.8,
+        "Mode": "Prop",
+        "Object name": "MedicBox2"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          3054.78076
+        ]
+      }
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 3020.57275,
+      "position": {
+        "x": 53.695488,
+        "y": 0.748157859,
+        "z": -11.6964741
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.707106769
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 0.8,
+        "Mode": "Prop",
+        "Object name": "MedicBox2"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          3054.78076
+        ]
+      }
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 3042.066,
+      "position": {
+        "x": 53.6895256,
+        "y": 0.7481578,
+        "z": -12.60718
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.707106769
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 0.8,
+        "Mode": "Prop",
+        "Object name": "MedicBox2"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          3054.78076
+        ]
+      }
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 3071.91943,
+      "position": {
+        "x": 53.75334,
+        "y": 0.748158336,
+        "z": -13.4884405
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.707106769
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 0.8,
+        "Mode": "Prop",
+        "Object name": "MedicBox2"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          3054.78076
+        ]
+      }
+    },
+    {
+      "name": "Trigger",
+      "uniqueId": 3096.65454,
+      "position": {
+        "x": 53.7266,
+        "y": 0.7481581,
+        "z": -14.4757462
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.707106769
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Size": 0.8,
+        "Mode": "Prop",
+        "Object name": "MedicBox2"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          3054.78076
+        ]
+      }
+    },
+    {
+      "name": "LogicGate",
+      "uniqueId": 3054.78076,
+      "position": {
+        "x": 54.5617638,
+        "y": 0.9741994,
+        "z": -8.766171
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.9976044,
+        "z": 0.0,
+        "w": 0.06917729
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Mode": "AND"
+      },
+      "runtimeData": {
+        "connectedIds": [
+          2966.02661
+        ]
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 3004.40845,
+      "position": {
+        "x": 54.71006,
+        "y": 1.02128327,
+        "z": -3.189816
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": -0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "<size=47><color=#ff0900>stage being in development этап существо в разработке</color></size>",
+        "Color": null
+      }
+    },
+    {
+      "name": "Monitor",
+      "uniqueId": 14.65214,
+      "position": {
+        "x": -0.8714319,
+        "y": 2.65528226,
+        "z": -2.61576414
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.7071068,
+        "z": 0.0,
+        "w": 0.7071068
+      },
+      "isKinematic": true,
+      "instantiationData": null,
+      "runtimeData": {
+        "connectedIds": [],
+        "Text": "<i><color=#0e00ff>▓SPORE▓</color></i>",
+        "Color": null
+      }
+    },
+    {
+      "name": "Button",
+      "uniqueId": 8.378248,
+      "position": {
+        "x": -1.46983337,
+        "y": 2.01043463,
+        "z": -1.47512412
+      },
+      "rotation": {
+        "x": -0.707106769,
+        "y": -0.7071069,
+        "z": 8.074902E-08,
+        "w": 8.074904E-08
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Toggle": false
+      },
+      "runtimeData": {
+        "connectedIds": [
+          9.226414
+        ],
+        "Signal": false
+      }
+    },
+    {
+      "name": "Spawner",
+      "uniqueId": 9.226414,
+      "position": {
+        "x": -1.558292,
+        "y": 1.98856974,
+        "z": -1.68633616
+      },
+      "rotation": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 0.5,
+        "w": 0.5
+      },
+      "isKinematic": true,
+      "instantiationData": {
+        "Prop name": "gravitygun",
+        "Kinematic": true,
+        "Distance": 1.0,
+        "Delete after": 3.0
+      },
+      "runtimeData": {
+        "connectedIds": []
+      }
+    }
+  ]
+}
